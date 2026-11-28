@@ -337,6 +337,7 @@ terms:
     variants: []
     forbidden: [五受陰, 五陰, 五盛陰]
     decision: "L1（Honk 2026-11-28）：用「蘊」不用「陰」——現代一般佛教徒看不懂「五陰」。原文有 upādāna 時保留「取」；泛稱 khandha 時作「五蘊」。"
+    reader_note: "Honk 指出現代讀者也分不出「取蘊」與「蘊」。正文仍保留「取」（命題層級：苦的是被執取的五蘊，不是五蘊本身），Layer C 在首次出現處附譯注說明「取」即執取。"
     examples: [sn56.11:4.2]
     status: provisional
 
