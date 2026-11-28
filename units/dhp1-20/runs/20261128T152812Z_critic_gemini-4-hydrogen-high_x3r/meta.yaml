@@ -1,0 +1,36 @@
+run_id: 20261128T152812Z_critic_gemini-4-hydrogen-high_x3r
+unit: dhp1-20
+role: critic
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+versions:
+  spec: '0.2'
+  rules: '0.5'
+  lexicon: '0.5'
+inputs:
+  source: dhp1-20
+  style_profile: docs/kumarajiva-style-profile.md
+  pattern_bank: docs/kumarajiva-pattern-bank.md
+  parallels:
+  - t210.9
+  layer_b: 20261128T145804Z_literal_gemini-4-hydrogen-high_x1
+  target: 20261128T152349Z_revise_gemini-4-hydrogen-high_x3
+  target_role: revise
+prompt_sha256: 9e802f2ff249c44df9a907fa6e6fe308e7b754fbc1fd83f1f84216ff7a1ccd47
+repo:
+  commit: a57c8cca547f167c40a445b996390ca97095495f
+  dirty: true
+timestamp: '2026-11-28T15:28:12.502773+00:00'
+duration_seconds: 124.286281782
+usage:
+  input_tokens: 48068
+  output_tokens: 23948
+  thinking_tokens: 22820
+  cache_read_tokens: 0
+  total_tokens: 72016
+agy_conversation_id: 42fd31e9-c524-4736-a927-d8ed92f328b4
+valid: true
+validation_errors: []
+notes: null

@@ -2,7 +2,7 @@ unit: dhp1-20
 title_pli: Yamakavagga
 title_zh_provisional: 法句經·雙品
 test_type: 偈頌型  # Phase 0 擴展試跑
-status: in_progress
+status: accepted      # Phase 0 擴展試跑；見 final/
 source:
   text: dhp1-20
   manifest: sources/manifest.yaml
