@@ -1,0 +1,31 @@
+run_id: 20261128T124442Z_literal_gemini-4-hydrogen-high_v0.2
+unit: sn56.11
+role: literal
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+versions:
+  spec: '0.1'
+  rules: '0.2'
+  lexicon: '0.2'
+inputs:
+  source: sn56.11
+  parallels:
+  - sa379
+prompt_sha256: a003d81321f05d05c1de04dfcef210a3999c2eb57ff1cea3a62fb18d0ced0181
+repo:
+  commit: 7f9cac52071744aea26325d142c38f45ac525b2a
+  dirty: true
+timestamp: '2026-11-28T12:44:42.968672+00:00'
+duration_seconds: 112.004159957
+usage:
+  input_tokens: 24559
+  output_tokens: 26635
+  thinking_tokens: 21255
+  cache_read_tokens: 0
+  total_tokens: 51194
+agy_conversation_id: 47dbbe9a-31d3-4689-9179-23fe8728d2a5
+valid: true
+validation_errors: []
+notes: null

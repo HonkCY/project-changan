@@ -1,0 +1,242 @@
+segments:
+- id: sn56.11:0.1
+  text: 相應部 56.11
+- id: sn56.11:0.2
+  text: 2. 轉法輪品
+- id: sn56.11:0.3
+  text: 轉法輪經
+  notes: pts1ed 異讀作 tathāgatena vutta 1。
+- id: sn56.11:1.1
+  text: 一時，世尊住於波羅奈仙人住處鹿野苑。
+- id: sn56.11:1.2
+  text: 於彼處，世尊對五比丘說：
+- id: sn56.11:2.1
+  text: 「諸比丘，此二邊不應由出家者奉行。
+  notes: 保留 pabbajitena na sevitabbā 的被動施事關係（由出家者奉行）。
+- id: sn56.11:2.2
+  text: 是哪二者？
+- id: sn56.11:2.3
+  text: 即是：於諸欲中耽著欲樂——低劣的、粗俗的、凡夫的、非聖的、無益的；以及自苦之行——苦的、非聖的、無益的。
+- id: sn56.11:2.4
+  text: 諸比丘，不趨近此二邊，由如來所覺的中道，生眼、生智，導向寂靜、通達、正覺、涅槃。
+- id: sn56.11:3.1
+  text: 諸比丘，什麼是由如來所覺、生眼、生智、導向寂靜、通達、正覺、涅槃的那中道呢？
+- id: sn56.11:3.2
+  text: 就是這八支聖道，即是——
+- id: sn56.11:3.3
+  text: 正見、正思惟、正語、正業、正命、正精進、正念、正定。
+- id: sn56.11:3.4
+  text: 諸比丘，這就是由如來所覺、生眼、生智、導向寂靜、通達、正覺、涅槃的那中道。
+- id: sn56.11:4.1
+  text: 又，諸比丘，這是苦聖諦——
+- id: sn56.11:4.2
+  text: 生也是苦，老也是苦，病也是苦，死也是苦，怨憎會是苦，愛別離是苦，求不得那也是苦——簡言之，五取蘊是苦。
+  notes: 依 lexicon canonical 譯作「怨憎會」；保留原文 -pi（也）之有無對比。
+- id: sn56.11:4.3
+  text: 又，諸比丘，這是苦集聖諦——
+- id: sn56.11:4.4
+  text: 即是此愛：能招後有、與喜貪俱、處處歡喜，即是——
+- id: sn56.11:4.5
+  text: 欲愛、有愛、無有愛。
+- id: sn56.11:4.6
+  text: 又，諸比丘，這是苦滅聖諦——
+- id: sn56.11:4.7
+  text: 就是對那愛的無餘離貪與滅、捨、捨離、解脫、無著。
+- id: sn56.11:4.8
+  text: 又，諸比丘，這是苦滅道聖諦——
+- id: sn56.11:4.9
+  text: 就是這八支聖道，即是——
+- id: sn56.11:4.10
+  text: 正見、〔正思惟、正語、正業、正命、正精進、正念、〕正定。
+  notes: 'peyyala_expanded_from: sn56.11:3.3'
+- id: sn56.11:5.1
+  text: 諸比丘，對於「這是苦聖諦」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+  notes: 採主詞前置（眼生起……光生起）以精確對齊 5.2 之 pubbe …pe… udapādi 省略位置。
+- id: sn56.11:5.2
+  text: 諸比丘，又對於「這苦聖諦應遍知」，對我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:5.1'
+- id: sn56.11:5.3
+  text: 諸比丘，又對於「這苦聖諦已遍知」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:6.1
+  text: 諸比丘，對於「這是苦集聖諦」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:6.2
+  text: 諸比丘，又對於「這苦集聖諦應斷」，對我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:6.1'
+- id: sn56.11:6.3
+  text: 諸比丘，又對於「這苦集聖諦已斷」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:7.1
+  text: 諸比丘，對於「這是苦滅聖諦」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:7.2
+  text: 諸比丘，又對於「這苦滅聖諦應作證」，對我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:7.1'
+- id: sn56.11:7.3
+  text: 諸比丘，又對於「這苦滅聖諦已作證」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:8.1
+  text: 諸比丘，對於「這是苦滅道聖諦」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:8.2
+  text: 諸比丘，又對於「這苦滅道聖諦應修」，對我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:8.1'
+- id: sn56.11:8.3
+  text: 諸比丘，又對於「這苦滅道聖諦已修」，對我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:9.1
+  text: 諸比丘，只要我對於此四聖諦的如此三轉十二行相如實知見尚未徹底清淨，那麼，諸比丘，我便不曾在包括諸天、包括魔、包括梵天的世間中，在包括沙門婆羅門、包括諸天與人的眾生中，宣稱「已覺無上正等覺」。
+- id: sn56.11:10.1
+  text: 諸比丘，當我對於此四聖諦的如此三轉十二行相如實知見已徹底清淨時，諸比丘，我便在包括諸天、包括魔、包括梵天的世間中，在包括沙門婆羅門、包括諸天與人的眾生中，宣稱「已覺無上正等覺」。
+- id: sn56.11:10.2
+  text: 又，對我而言，智與見生起：
+  notes: 原文作 ñāṇañca ... dassanaṁ（並列兩名詞），故不合併譯作「知見」。
+- id: sn56.11:10.3
+  text: 「我有不動解脫，這是最後生，現在沒有後有。」
+- id: sn56.11:10.4
+  text: 世尊說了此話。
+- id: sn56.11:10.5
+  text: 心喜的五比丘歡喜讚歎世尊所說的話。
+- id: sn56.11:11.1
+  text: 又，當這解說正被宣說時，於尊者憍陳如生起了遠塵離垢法眼：
+- id: sn56.11:11.2
+  text: 「凡是任何集法，那一切都是滅法。」
+- id: sn56.11:12.1
+  text: 又，當法輪已由世尊轉時，地居天出聲宣告：
+- id: sn56.11:12.2
+  text: 「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」
+- id: sn56.11:12.3
+  text: 聽聞地居天的聲音後，四大王天出聲宣告：
+- id: sn56.11:12.4
+  text: 「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」
+- id: sn56.11:12.5
+  text: 聽聞四大王天的聲音後，三十三天〔出聲宣告：「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」聽聞三十三天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4（因 12.6 與 12.10 皆無前段諸天之「聽聞……聲音後」，故「聽聞三十三天的聲音後」屬此處 …pe… 省略範圍）'
+- id: sn56.11:12.6
+  text: 夜摩天〔出聲宣告：「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」聽聞夜摩天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.7
+  text: 兜率天〔出聲宣告：「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」聽聞兜率天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.8
+  text: 化樂天〔出聲宣告：「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」聽聞化樂天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.9
+  text: 他化自在天〔出聲宣告：「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」聽聞他化自在天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.10
+  text: 梵眾天出聲宣告：
+- id: sn56.11:12.11
+  text: 「這無上法輪已由世尊於波羅奈仙人住處鹿野苑轉，不可由沙門、或婆羅門、或天、或魔、或梵天、或世間中任何人逆轉。」
+- id: sn56.11:13.1
+  text: 如此，於那剎那、於那頃刻、於那須臾，聲音上升傳達直至梵天界。
+- id: sn56.11:13.2
+  text: 而且，這十千世界震動、普遍震動、劇烈顫動，並且有無量、廣大的光明於世間顯現，超越了諸天的天威德。
+- id: sn56.11:14.1
+  text: 那時，世尊說出這感興語：
+- id: sn56.11:14.2
+  text: 「啊，憍陳如確實已知！啊，憍陳如確實已知！」
+- id: sn56.11:14.3
+  text: 如此，這便成為了尊者憍陳如的「阿若憍陳如」這個名號。
+- id: sn56.11:14.4
+  text: 第一。
+uncertainties:
+- type: variant
+  segment: sn56.11:0.3
+  source_span: Dhammacakkappavattanasutta
+  candidates:
+  - 轉法輪經 (Dhammacakkappavattanasutta)
+  - 如來所說經第一 (tathāgatena vutta 1)
+  preferred: 轉法輪經 (Dhammacakkappavattanasutta)
+  confidence: 0.9
+  reason: 底本正讀作 Dhammacakkappavattanasutta，pts1ed 異讀作 tathāgatena vutta 1。
+- type: variant
+  segment: sn56.11:4.2
+  source_span: pañcupādānakkhandhā
+  candidates:
+  - 五取蘊是苦 (pañcupādānakkhandhā)
+  - 五取蘊也是苦 (pañcupādānakkhandhāpi)
+  preferred: 五取蘊是苦 (pañcupādānakkhandhā)
+  confidence: 0.85
+  reason: pts1ed 與 mr 異讀作 pañcupādānakkhandhāpi，多出表示「也」的 pi，不改變核心命題。
+- type: variant
+  segment: sn56.11:4.4
+  source_span: ponobbhavikā / seyyathidaṁ
+  candidates:
+  - ponobbhavikā / seyyathidaṁ
+  - ponobhavikā (bj) / seyyathīdaṁ (bj, sya-all, km, pts1ed)
+  preferred: ponobbhavikā / seyyathidaṁ
+  confidence: 0.95
+  reason: 僅為寫本拼寫長短音差異，不影響語義。
+- type: variant
+  segment: sn56.11:9.1
+  source_span: abhisambuddho’ti paccaññāsiṁ
+  candidates:
+  - abhisambuddho’ti paccaññāsiṁ
+  - abhisambuddho paccaññāsiṁ (bj, sya-all, km)
+  preferred: abhisambuddho’ti paccaññāsiṁ
+  confidence: 0.9
+  reason: bj、sya-all、km 異讀省略引語標記 ’ti，不改變語義。
+- type: variant
+  segment: sn56.11:10.3
+  source_span: vimutti
+  candidates:
+  - 解脫 / 不動解脫 (vimutti)
+  - 心解脫 (cetovimutti, bj, pts1ed)
+  preferred: 解脫 / 不動解脫 (vimutti)
+  confidence: 0.75
+  reason: bj 與 pts1ed 異讀作 cetovimutti（心解脫），與底本 vimutti 範疇略有差異。
+- type: grammatical
+  segment: sn56.11:10.3
+  source_span: akuppā me vimutti
+  candidates:
+  - 我有不動解脫
+  - 我的解脫是不可動搖的（述語句）
+  preferred: 我有不動解脫
+  confidence: 0.75
+  reason: akuppā 可解作修飾語或表語形容詞（「我的解脫不動」）；為遵守 lexicon canonical「不動解脫」，取領屬／與格「我有不動解脫」。
+- type: variant
+  segment: sn56.11:13.1
+  source_span: tena layena
+  candidates:
+  - 保留 tena layena（於那頃刻）
+  - 依異讀註記檢視諸本取捨 (etthantare pāṭho si, sya-all, km)
+  preferred: 保留 tena layena（於那頃刻）
+  confidence: 0.8
+  reason: 底本標註 tena layena 見於 si、sya-all、km 等寫本，部分寫本或無此詞，屬同義時間副詞並列。
+- type: lexical
+  segment: sn56.11:14.2
+  source_span: bho
+  candidates:
+  - 感嘆詞（啊）
+  - 呼格（諸位／朋友）
+  preferred: 感嘆詞（啊）
+  confidence: 0.7
+  reason: vata bho 連用於感興語中多表驚歎語氣，但 bho 本身亦可作為對聽眾或憍陳如的呼語。
+new_terms:
+- lemma: Saṁyutta Nikāya
+  provisional_rendering: 相應部
+  segment: sn56.11:0.1
+  reason: 經典部類名稱，lexicon 尚未收錄。
+- lemma: vagga
+  provisional_rendering: 品
+  segment: sn56.11:0.2
+  reason: 經集分類單位「品」，lexicon 尚未收錄。
+- lemma: sutta
+  provisional_rendering: 經
+  segment: sn56.11:0.3
+  reason: 文體／經典名稱「經」，lexicon 尚未收錄。
+- lemma: pothujjanika
+  provisional_rendering: 凡夫的
+  segment: sn56.11:2.3
+  reason: 由技術詞 puthujjana（凡夫）派生之形容詞，lexicon 尚未收錄。
+- lemma: anariya
+  provisional_rendering: 非聖的
+  segment: sn56.11:2.3
+  reason: 與 ariya（聖）相對之否定詞，lexicon 尚未收錄。
+- lemma: asesa
+  provisional_rendering: 無餘
+  segment: sn56.11:4.7
+  reason: 常見於滅諦公式 asesavirāganirodha，lexicon 僅收 virāga 與 nirodha。
+- lemma: veyyākaraṇa
+  provisional_rendering: 解說
+  segment: sn56.11:11.1
+  reason: 早期佛典指稱闡述／記說之術語，lexicon 尚未收錄。
+- lemma: brahmaloka
+  provisional_rendering: 梵天界
+  segment: sn56.11:13.1
+  reason: 宇宙論界域名稱，lexicon 僅收 Brahmā 與 brahmakāyikā devā。
