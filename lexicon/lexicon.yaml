@@ -628,22 +628,22 @@ terms:
     variants: [不死]
     semantic_notes: "amatassa dvārā 作「甘露門」。"
     historical_notes: "羅什 130 次（「能開甘露門」T09n0262_p0024c05），阿含亦常用；「不死門」不見於任何語料。"
-    status: contested
-    pending_honk: true
+    status: adopted
+    decision: "Honk 2026-11-28 同意"
   - lemma: Sahampati
     canonical: 娑婆世界主梵天
     variants: [梵天]
     forbidden: [娑漢波提]
     historical_notes: "羅什作「娑婆世界主梵天王」（T09n0262_p0002a18）。worker 自造「娑漢波提」不見於任何語料。首次出現用全稱，其後可簡稱「梵天」。"
-    status: contested
-    pending_honk: true
+    status: adopted
+    decision: "Honk 2026-11-28 同意"
   - lemma: bhante（稱呼佛陀）
     canonical: 世尊
     variants: []
     forbidden: [大德]
     semantic_notes: "比丘、天人直接稱呼佛陀時作「世尊」；「大德」在羅什譯典中用於稱呼比丘（如「大德須菩提」），不用於佛陀。比丘之間的 bhante／āvuso 另議。"
-    status: contested
-    pending_honk: true
+    status: adopted
+    decision: "Honk 2026-11-28 同意"
   - {lemma: idappaccayatā paṭiccasamuppāda, canonical: 此緣性、緣起, semantic_notes: "首次出現附譯注。", status: provisional}
   - {lemma: upadhi, canonical: 依, semantic_notes: "sabbūpadhipaṭinissagga 作「捨離一切依」。", status: provisional}
   - {lemma: ālaya, canonical: 執著, variants: [樂著], status: provisional}
