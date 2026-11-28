@@ -1,0 +1,22 @@
+# SN 56.11 決策紀錄（spec §10、§13）
+# by: coordinator（Claude Opus 5.5）| human（Honk）
+
+- date: 2026-11-28
+  by: human
+  stage: human review of round 2 Layer C
+  refs: [20261128T124649Z_literary_gemini-4-hydrogen-high_v0.2, 20261128T125035Z_critic_gemini-4-hydrogen-high_v0.2]
+  decision: 方向正確，往此版本收斂，不改整體方向。
+  notes:
+    - 讀起來已有譯經感，不只是直譯加文言虛詞。
+    - 認可的處理範例：「凡有生起，無不滅者」「憍陳如已知哉！」——簡潔、自然、有節奏，且未加義。
+    - 三轉十二行相（5.1–8.3）要整段重整節奏，不要逐句修補。
+    - 不必把每句都修成名句；保留早期佛典直接、樸素、程序性的氣質。
+  follow_up: 新增修潤（revise）步驟；以上原則寫入 rules R6 與 literary / revise prompt。
+
+- date: 2026-11-28
+  by: coordinator
+  stage: adjudication of round 2 critic report
+  decision: critic 六項 findings 全數成立，交修潤步驟處理。
+  notes:
+    - 9.1 漏譯 yāvakīvaṁ 的時間條件關係（minor/omission），修潤時必須補回。
+    - 12.x「世間一切」宜回到「任何人」義（kenaci），屬 minor。

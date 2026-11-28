@@ -2,6 +2,13 @@
 
 每一次規則或術語變更都要記錄：change / reason / affected passages / 是否需重跑（spec §11）。
 
+## rules v0.3 — 2026-11-28
+
+- **change**：新增 R6「樸素優先於藻飾」；新增修潤（revise）步驟與 prompt。
+- **reason**：Honk 審閱 SN 56.11 第二輪譯文後的回饋（見 units/sn56.11/decisions.yaml）。
+- **affected passages**：SN 56.11 第二輪 Layer C。
+- **rerun needed**：否，以修潤步驟接續第二輪譯文。
+
 ## rules v0.2 · lexicon v0.2 — 2026-11-28
 
 - **change**：

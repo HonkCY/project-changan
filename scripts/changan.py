@@ -5,6 +5,7 @@
   scripts/changan.py run literal  --unit sn56.11 --model gemini-4-hydrogen-high
   scripts/changan.py run literary --unit sn56.11 --model ... --layer-b <run_id>
   scripts/changan.py run critic   --unit sn56.11 --model ... --target <run_id> [--layer-b <run_id>]
+  scripts/changan.py run revise   --unit sn56.11 --model ... --target <layer_c_run> --critic <critic_run> --layer-b <run_id>
   scripts/changan.py check <run_id> --unit sn56.11      # 重新驗證既有輸出
   scripts/changan.py render <run_id> --unit sn56.11     # 印出可讀譯文
 
@@ -29,7 +30,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-ROLES = ("literal", "literary", "critic")
+ROLES = ("literal", "literary", "critic", "revise")
+LITERARY_ROLES = ("literary", "revise")
 
 
 # ── 讀取專案資料 ────────────────────────────────────────────
@@ -95,7 +97,8 @@ def section(title: str, body: str) -> str:
     return f"\n\n========== {title} ==========\n\n{body.strip()}\n"
 
 
-def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None) -> tuple[str, dict]:
+def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
+                 critic: str | None = None) -> tuple[str, dict]:
     u = load_yaml(unit_dir(unit) / "unit.yaml")
     segs, variants = source_segments(u["source"]["text"])
     inputs: dict = {"source": u["source"]["text"]}
@@ -121,12 +124,26 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None) 
                              (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
         inputs["layer_b"] = layer_b
 
+    if role == "revise":
+        if not (target and critic and layer_b):
+            sys.exit("revise 需要 --target、--critic、--layer-b")
+        parts.append(section(f"Layer B 語義基線（run {layer_b}）",
+                             (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
+        parts.append(section(f"待修潤的 Layer C（run {target}）",
+                             (run_dir(unit, target) / "output.yaml").read_text(encoding="utf-8")))
+        parts.append(section(f"審查報告（run {critic}）",
+                             (run_dir(unit, critic) / "output.yaml").read_text(encoding="utf-8")))
+        dec = unit_dir(unit) / "decisions.yaml"
+        if dec.exists():
+            parts.append(section("人類審閱與 coordinator 裁定（decisions.yaml）", dec.read_text(encoding="utf-8")))
+        inputs.update({"layer_b": layer_b, "target": target, "critic": critic})
+
     if role == "critic":
         if not target:
             sys.exit("critic 需要 --target")
         tmeta = load_yaml(run_dir(unit, target) / "meta.yaml")
-        kind = "Layer C 文學譯文" if tmeta["role"] == "literary" else "Layer B 語義譯文"
-        if layer_b and tmeta["role"] == "literary":
+        kind = "Layer C 文學譯文" if tmeta["role"] in LITERARY_ROLES else "Layer B 語義譯文"
+        if layer_b and tmeta["role"] in LITERARY_ROLES:
             parts.append(section(f"參考：Layer B 語義基線（run {layer_b}）",
                                  (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
             inputs["layer_b"] = layer_b
@@ -189,7 +206,7 @@ def validate(role: str, out, seg_ids: list[str]) -> list[str]:
         for s in out.get("segments") or []:
             if not (s.get("text") or "").strip():
                 errs.append(f"{s.get('id')} 譯文空白")
-    elif role == "literary":
+    elif role in LITERARY_ROLES:
         covered = []
         for p in out.get("passages") or []:
             covered.extend(p.get("segments") or [])
@@ -210,7 +227,7 @@ def validate(role: str, out, seg_ids: list[str]) -> list[str]:
 # ── 指令 ───────────────────────────────────────────────────
 
 def cmd_run(a):
-    prompt, inputs = build_prompt(a.role, a.unit, a.layer_b, a.target)
+    prompt, inputs = build_prompt(a.role, a.unit, a.layer_b, a.target, a.critic)
     u = load_yaml(unit_dir(a.unit) / "unit.yaml")
     seg_ids = list(source_segments(u["source"]["text"])[0].keys())
 
@@ -279,7 +296,7 @@ def cmd_render(a):
     if meta["role"] == "literal":
         for s in out["segments"]:
             print(f"{s['id']}\t{s['text']}")
-    elif meta["role"] == "literary":
+    elif meta["role"] in LITERARY_ROLES:
         for p in out["passages"]:
             print(p["text"].strip(), end="\n\n")
         for n in out.get("notes") or []:
@@ -299,6 +316,7 @@ def main():
     r.add_argument("--model", required=True)
     r.add_argument("--layer-b")
     r.add_argument("--target")
+    r.add_argument("--critic")
     r.add_argument("--tag")
     r.add_argument("--note")
     r.add_argument("--timeout", type=int, default=900)
