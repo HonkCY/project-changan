@@ -6,3 +6,4 @@ __pycache__/
 # agy / 本機設定
 .gemini/
 .claude/settings.local.json
+corpus/raw/

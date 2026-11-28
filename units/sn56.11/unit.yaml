@@ -1,7 +1,7 @@
 unit: sn56.11
 title_pli: Dhammacakkappavattanasutta
 title_zh_provisional: 轉法輪經
-status: in_progress   # in_progress | under_review | accepted
+status: accepted      # baseline（羅什語料研究前）；見 final/ 與 decisions.yaml
 source:
   text: sn56.11
   manifest: sources/manifest.yaml

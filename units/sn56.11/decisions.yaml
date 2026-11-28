@@ -31,3 +31,26 @@
     - critic 建議的破折號句式（「——於此生眼」）不採用，破折號不合譯經體。
     - 9.1「方其我」改掉；9.1 與 10.1 須保持前後呼應的對稱句式。
     - 其餘段落（尤其 Honk 點名喜歡的 11.2、14.2）不動。
+
+- date: 2026-11-28
+  by: coordinator
+  stage: final adjudication (revise r2)
+  refs: [20261128T130253Z_revise_gemini-4-hydrogen-high_r2, 20261128T130459Z_critic_gemini-4-hydrogen-high_r2]
+  decision: 停止修潤迴圈，以 r2 加兩處 coordinator 小改定稿，標記為 accepted（羅什語料研究前的 baseline）。
+  notes:
+    - r2 審查 fidelity 5 / doctrine 5 / terminology 5 / style 4，無語義問題。
+    - 停止理由：critic 開始擺盪。它對三轉十二行相建議回到引語置首（即 round 2 被它批評「孤懸」的寫法），
+      對 12.x 建議回到「世間一切」（即 r1 被它批評「泛化」的寫法）。
+    - 不採納：三轉十二行相句型維持 r2（「我於『……』，先未聞法中，生眼、生智、生慧、生明、生光」）。
+    - 採納並由 coordinator 直接修改：12.x「乃至世間任何人所能逆轉」→「及世間餘眾所能逆轉」（「任何人」為白話；「餘眾」不窄化為人類）；
+      13.2「劇顫」→「普震」。
+    - Honk 指示 SN 56.11 保留為語料研究前的 baseline；style profile 完成後再評估是否重潤。
+  acceptance_checklist:   # spec §14
+    semantic_baseline: done
+    literary_version: done
+    fidelity_review: passed (critic r2 fidelity 5)
+    terminology_validation: passed (critic r2 terminology 5)
+    doctrinal_drift_check: passed (critic r2 doctrine 5)
+    provenance: complete (final.yaml lineage)
+    uncertainties: 見 final.yaml open_uncertainties
+    coordinator_approval: yes

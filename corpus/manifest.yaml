@@ -1,0 +1,93 @@
+# 鳩摩羅什 corpus 清單（spec §0.2）
+# 用途：只學習羅什的漢語生成方式，不作為 doctrine source。
+# 文本取自 CBETA API（https://cbdata.dila.edu.tw/stable/），依 CBETA 授權（CC BY-NC-SA 3.0 TW）。
+# 原始文本不進 git（corpus/raw/，由 scripts/corpus_fetch.py 重建）；repo 只保存清單、統計與附出處的短引文。
+#
+# tier:
+#   core      譯者歸屬可靠、文體代表性高，作為 style profile 的主要依據
+#   secondary 歸屬大致可靠但為合譯、論書或篇幅特殊，統計時分開報告
+#   excluded  歸屬存疑、非譯作或文體不具代表性，不納入
+# 歸屬判斷為初步分級，Phase 0 會再對照《出三藏記集》卷二所載羅什譯經目錄（T2145）核實。
+
+source: CBETA API stable
+retrieved: null   # 由 fetch 腳本寫入 corpus/raw/manifest.lock.json
+
+kumarajiva:
+  core:
+    - {work: T0262, title: 妙法蓮華經, genre: sutra-narrative}
+    - {work: T0475, title: 維摩詰所說經, genre: sutra-dialogue}
+    - {work: T0235, title: 金剛般若波羅蜜經, genre: sutra-dialogue}
+    - {work: T0227, title: 小品般若波羅蜜經, genre: sutra-dialogue}
+    - {work: T0223, title: 摩訶般若波羅蜜經, genre: sutra-dialogue}
+    - {work: T0366, title: 佛說阿彌陀經, genre: sutra-narrative}
+    - {work: T0586, title: 思益梵天所問經, genre: sutra-dialogue}
+    - {work: T0642, title: 佛說首楞嚴三昧經, genre: sutra-dialogue}
+    - {work: T0201, title: 大莊嚴論經, genre: narrative}
+    - {work: T0208, title: 眾經撰雜譬喻, genre: narrative}
+    - {work: T0389, title: 佛垂般涅槃略說教誡經, genre: sutra-sermon}
+    - {work: T0614, title: 坐禪三昧經, genre: meditation-manual}
+    - {work: T1646, title: 成實論, genre: abhidharma, note: 早期佛教術語的重要來源（非大乘論書）}
+  secondary:
+    - {work: T1435, title: 十誦律, genre: vinaya-narrative, note: 與弗若多羅合譯；含大量早期敘事與四諦等術語}
+    - {work: T1509, title: 大智度論, genre: treatise, note: 引用大量阿含經文，是早期術語對譯的重要證據；義理為大乘，須嚴守 doctrine firewall}
+    - {work: T1564, title: 中論, genre: treatise}
+    - {work: T1568, title: 十二門論, genre: treatise}
+    - {work: T1569, title: 百論, genre: treatise}
+    - {work: T1521, title: 十住毘婆沙論, genre: treatise}
+    - {work: T0616, title: 禪法要解, genre: meditation-manual}
+    - {work: T0653, title: 佛藏經, genre: sutra-dialogue}
+    - {work: T0657, title: 佛說華手經, genre: sutra-dialogue}
+    - {work: T0420, title: 自在王菩薩經, genre: sutra-dialogue}
+    - {work: T0482, title: 持世經, genre: sutra-dialogue}
+    - {work: T0286, title: 十住經, genre: sutra-dialogue}
+    - {work: T0454, title: 佛說彌勒下生成佛經, genre: sutra-narrative}
+    - {work: T0456, title: 佛說彌勒大成佛經, genre: sutra-narrative}
+  excluded:
+    - {work: T1484, title: 梵網經, reason: 學界普遍視為漢地撰述}
+    - {work: T0245, title: 佛說仁王般若波羅蜜經, reason: 學界普遍視為漢地撰述}
+    - {work: T0613, title: 禪祕要法經, reason: 「等譯」，歸屬與成書存疑}
+    - {work: T1856, title: 鳩摩羅什法師大義, reason: 問答書信，非譯作}
+    - {work: B0024, title: 佛說阿彌陀經註釋會要, reason: 後世註釋}
+    - {work: T2046, title: 馬鳴菩薩傳, reason: 傳記，篇幅過小}
+    - {work: T2047a, title: 龍樹菩薩傳, reason: 傳記，篇幅過小}
+    - {work: T2047b, title: 龍樹菩薩傳, reason: 傳記，篇幅過小}
+    - {work: T2048, title: 提婆菩薩傳, reason: 傳記，篇幅過小}
+    - {work: T0250, title: 摩訶般若波羅蜜大明呪經, reason: 篇幅過小且歸屬存疑}
+  unverified:
+    # 歸屬待依《出三藏記集》核實，核實前不納入統計
+    - T0035
+    - T0123
+    - T0307
+    - T0335
+    - T0382
+    - T0426
+    - T0464
+    - T0484
+    - T0615
+    - T0617
+    - T0625
+    - T0650
+    - T0703
+    - T0988
+    - T1436
+    - T1489
+    - T1659
+
+# 對照組：區分「羅什獨有」與「時代共通」的寫法
+contrast:
+  parallel_translations:
+    # 同一部經的不同譯本，用於逐段比較
+    - {group: 法華, work: T0263, title: 正法華經, translator: 竺法護, date: 286}
+    - {group: 維摩, work: T0474, title: 佛說維摩詰經, translator: 支謙, date: 約223-253}
+    - {group: 維摩, work: T0476, title: 說無垢稱經, translator: 玄奘, date: 650}
+    - {group: 金剛, work: T0236a, title: 金剛般若波羅蜜經, translator: 菩提流支, date: 509}
+    - {group: 金剛, work: T0237, title: 金剛般若波羅蜜經, translator: 真諦, date: 562}
+    - {group: 金剛, work: T0239, title: 能斷金剛般若波羅蜜多經, translator: 義淨, date: 703}
+    - {group: 小品, work: T0224, title: 道行般若經, translator: 支婁迦讖, date: 179}
+    - {group: 小品, work: T0225, title: 大明度經, translator: 支謙, date: 約223-253}
+    - {group: 阿彌陀, work: T0367, title: 稱讚淨土佛攝受經, translator: 玄奘, date: 650}
+  agama_register:
+    # 早期佛典的既有漢譯文體（長安計畫要超越的對象，也是同時代參照）
+    - {work: T0001, title: 長阿含經, translator: 佛陀耶舍、竺佛念, date: 413, note: 與羅什同時期在長安譯出}
+    - {work: T0026, title: 中阿含經, translator: 瞿曇僧伽提婆, date: 397-398}
+    - {work: T0099, title: 雜阿含經, translator: 求那跋陀羅, date: 435-443}

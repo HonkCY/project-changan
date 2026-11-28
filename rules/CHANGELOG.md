@@ -2,6 +2,14 @@
 
 每一次規則或術語變更都要記錄：change / reason / affected passages / 是否需重跑（spec §11）。
 
+## spec v0.2 — 2026-11-28
+
+- **change**：新增 §0.1 Objective（忠實、義理、術語為底線；在底線內最大化漢文的美、節奏、自然、可誦；避免收斂成「更精緻的現代南傳直譯」），
+  新增 §0.2 Kumārajīva Corpus Principle（羅什規則由實際語料歸納；corpus 只學漢語生成方式，不作 doctrine source）。
+- **reason**：Honk 在擴展到下一批經文前補充的 project-level 原則。
+- **affected passages**：SN 56.11 保留為語料研究前的 baseline，之後評估是否重潤。
+- **rerun needed**：待 style profile 完成、rules 依其修訂後再決定。
+
 ## rules v0.3 — 2026-11-28
 
 - **change**：新增 R6「樸素優先於藻飾」；新增修潤（revise）步驟與 prompt。
