@@ -1,7 +1,6 @@
-# 轉法輪經（SN 56.11）
+# 轉法輪經（SN 56.11）— pre-profile baseline
 
-> 長安計畫 baseline 譯本（羅什語料研究前）。rules v0.3 · lexicon v0.2 · 2026-11-28
-> 出處與審查紀錄見 `final.yaml` 與 `decisions.yaml`。
+> rules 0.3 · lexicon 0.2。出處與審查紀錄見 `final.yaml` 與 `decisions.yaml`。
 
 相應部 56.11
 

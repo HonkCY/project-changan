@@ -1,0 +1,234 @@
+segments:
+- id: sn56.11:0.1
+  text: 相應部 56.11
+- id: sn56.11:0.2
+  text: 2. 轉法輪品
+- id: sn56.11:0.3
+  text: 轉法輪經
+  notes: pts1ed 作 tathāgatena vutta 1。
+- id: sn56.11:1.1
+  text: 一時，世尊住於波羅奈仙人住處的鹿野苑。
+- id: sn56.11:1.2
+  text: 在那裡，世尊對五比丘說：
+- id: sn56.11:2.1
+  text: 「比丘們！此二邊是出家者所不應親近奉行的。
+- id: sn56.11:2.2
+  text: 是哪兩種呢？
+- id: sn56.11:2.3
+  text: 即此於諸欲中耽著欲樂，它是低劣的、村野的、凡夫的、非聖的、無益的；與此自苦之行，它是苦的、非聖的、無益的。
+  notes: 依 lexicon，kāmasukhallikānuyoga 譯「耽著欲樂」，attakilamathānuyoga 譯「自苦之行」，dukkha 作為形容詞亦譯「苦」。
+- id: sn56.11:2.4
+  text: 比丘們！不趨近此二邊，為如來所覺的中道，能生眼、生智，導向寂靜、通達、正覺、涅槃。
+- id: sn56.11:3.1
+  text: 比丘們！什麼是那為如來所覺，能生眼、生智，導向寂靜、通達、正覺、涅槃的中道呢？
+- id: sn56.11:3.2
+  text: 正是這八正道，即是：
+- id: sn56.11:3.3
+  text: 正見、正思惟、正語、正業、正命、正精進、正念、正定。
+- id: sn56.11:3.4
+  text: 比丘們！這就是那為如來所覺，能生眼、生智，導向寂靜、通達、正覺、涅槃的中道。
+- id: sn56.11:4.1
+  text: 比丘們！復次，這是苦聖諦：
+- id: sn56.11:4.2
+  text: 生也是苦，老也是苦，病也是苦，死也是苦，怨憎會是苦，愛別離是苦，求不得那也是苦——簡言之，五取蘊是苦。
+  notes: 依 lexicon 採用 canonical「怨憎會」「愛別離」「求不得」（appiyehi sampayoga 字面為「與不喜愛者會合」）。pts1ed、mr 於 pañcupādānakkhandhā 後另有 -pi（也）。
+- id: sn56.11:4.3
+  text: 比丘們！復次，這是苦集聖諦：
+- id: sn56.11:4.4
+  text: 即是此愛，能招後有、與喜貪俱、處處歡喜，即是：
+- id: sn56.11:4.5
+  text: 欲愛、有愛、無有愛。
+- id: sn56.11:4.6
+  text: 比丘們！復次，這是苦滅聖諦：
+- id: sn56.11:4.7
+  text: 即是正是此愛之無餘離貪與滅、捨、捨離、解脫、無著。
+- id: sn56.11:4.8
+  text: 比丘們！復次，這是苦滅道聖諦：
+- id: sn56.11:4.9
+  text: 正是這八正道，即是：
+- id: sn56.11:4.10
+  text: 正見、〔正思惟、正語、正業、正命、正精進、正念、〕正定。
+  notes: 'peyyala_expanded_from: sn56.11:3.3'
+- id: sn56.11:5.1
+  text: 比丘們！『這是苦聖諦』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:5.2
+  text: 比丘們！『而此苦聖諦應遍知』，於我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:5.1'
+- id: sn56.11:5.3
+  text: 比丘們！『而此苦聖諦已遍知』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:6.1
+  text: 比丘們！『這是苦集聖諦』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:6.2
+  text: 比丘們！『而此苦集聖諦應斷』，於我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:6.1'
+- id: sn56.11:6.3
+  text: 比丘們！『而此苦集聖諦已斷』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:7.1
+  text: 比丘們！『這是苦滅聖諦』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:7.2
+  text: 比丘們！『而此苦滅聖諦應作證』，於我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:7.1'
+- id: sn56.11:7.3
+  text: 比丘們！『而此苦滅聖諦已作證』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:8.1
+  text: 比丘們！『這是苦滅道聖諦』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:8.2
+  text: 比丘們！『而此苦滅道聖諦應修』，於我而言，於先〔未聞法，眼生起、智生起、慧生起、明生起、光〕生起。
+  notes: 'peyyala_expanded_from: sn56.11:8.1'
+- id: sn56.11:8.3
+  text: 比丘們！『而此苦滅道聖諦已修』，於我而言，於先未聞法，眼生起、智生起、慧生起、明生起、光生起。
+- id: sn56.11:9.1
+  text: 比丘們！只要我對此四聖諦如此三轉十二行相的如實知見尚未充分清淨，比丘們！我在此期間絕不於有天、有魔、有梵天的世間，於有沙門與婆羅門、有天與人的眾生中，宣稱：『我已覺阿耨多羅三藐三菩提』。
+- id: sn56.11:10.1
+  text: 比丘們！然而當我對此四聖諦如此三轉十二行相的如實知見已充分清淨時，比丘們！那時我才於有天、有魔、有梵天的世間，於有沙門與婆羅門、有天與人的眾生中，宣稱：『我已覺阿耨多羅三藐三菩提』。
+- id: sn56.11:10.2
+  text: 復次，於我，智與見生起：
+- id: sn56.11:10.3
+  text: 『我有不壞解脫，這是最後生，如今不再有後有。』」
+  notes: bj、pts1ed 作 cetovimutti（心解脫）。
+- id: sn56.11:10.4
+  text: 世尊說了這些。
+- id: sn56.11:10.5
+  text: 心意歡喜的五比丘隨喜了世尊所說。
+- id: sn56.11:11.1
+  text: 而當此解說正被宣說時，尊者憍陳如遠塵離垢，得法眼淨：
+  notes: 依 lexicon 採用 canonical「遠塵離垢，得法眼淨」，已含 udapādi（生起）之義。
+- id: sn56.11:11.2
+  text: 「凡任何是集法者，這一切皆是滅法。」
+- id: sn56.11:12.1
+  text: 而當法輪被世尊轉動時，地神揚聲宣告：
+- id: sn56.11:12.2
+  text: 「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」
+- id: sn56.11:12.3
+  text: 聽聞了地神的聲音後，四天王揚聲宣告：
+- id: sn56.11:12.4
+  text: 「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」
+- id: sn56.11:12.5
+  text: 聽聞了四天王的聲音後，三十三天〔揚聲宣告：「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」聽聞了三十三天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4；因 sn56.11:12.6 及 sn56.11:12.10 段首未出「聽聞了……的聲音後」，此處暫將該承接句併入展開範圍，並另列 uncertainty。'
+- id: sn56.11:12.6
+  text: 夜摩天〔揚聲宣告：「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」聽聞了夜摩天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.7
+  text: 兜率天〔揚聲宣告：「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」聽聞了兜率天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.8
+  text: 化樂天〔揚聲宣告：「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」聽聞了化樂天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.9
+  text: 他化自在天〔揚聲宣告：「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」聽聞了他化自在天的聲音後，〕
+  notes: 'peyyala_expanded_from: sn56.11:12.3, sn56.11:12.4'
+- id: sn56.11:12.10
+  text: 梵眾天揚聲宣告：
+- id: sn56.11:12.11
+  text: 「此無上法輪，已被世尊於波羅奈仙人住處鹿野苑轉，是沙門、或婆羅門、或天、或魔、或梵天、或世間任何者所不可逆轉的。」
+- id: sn56.11:13.1
+  text: 於是，於那一剎那、那一瞬息、那一須臾，聲音上升直達梵天世界。
+  notes: 異讀記 tena layena 僅見於 si、sya-all、km 寫本。
+- id: sn56.11:13.2
+  text: 並且這十千世界震動、極震動、劇烈搖動，且無量、廣大的光明於世間顯現，超越了諸天的天威。
+- id: sn56.11:14.1
+  text: 那時，世尊發出了此感興語：
+- id: sn56.11:14.2
+  text: 「啊，憍陳如確實已知！啊，憍陳如確實已知！」
+- id: sn56.11:14.3
+  text: 於是，尊者憍陳如便有了「阿若憍陳如」這個名字。
+  notes: 「阿若憍陳如」為 lexicon canonical，由 aññāsi（已知）與 Koṇḍañña 合成，承接 14.2 解釋名號由來。
+- id: sn56.11:14.4
+  text: 第一。
+  notes: 品中第一經之結尾標記。
+uncertainties:
+- type: variant
+  segment: sn56.11:0.3
+  source_span: Dhammacakkappavattanasutta
+  candidates:
+  - 轉法輪經（Dhammacakkappavattanasutta）
+  - 如來所說第一經（tathāgatena vutta 1）
+  preferred: 轉法輪經（Dhammacakkappavattanasutta）
+  confidence: 0.9
+  reason: pts1ed 作 tathāgatena vutta 1；多數版本作 Dhammacakkappavattanasutta，且與 12.1–12.11 核心內容一致。
+- type: variant
+  segment: sn56.11:4.2
+  source_span: pañcupādānakkhandhā dukkhā
+  candidates:
+  - 五取蘊是苦（無 -pi）
+  - 五取蘊也是苦（pañcupādānakkhandhāpi）
+  preferred: 五取蘊是苦（無 -pi）
+  confidence: 0.75
+  reason: pts1ed 與 mr 作 pañcupādānakkhandhāpi；主底本無 -pi，與總結句（saṅkhittena）之結構相符。
+- type: grammatical
+  segment: sn56.11:4.7
+  source_span: asesavirāganirodho
+  candidates:
+  - 無餘離貪與滅（asesa 修飾 virāga-nirodha 並列複合詞）
+  - 由無餘離貪而滅（tatpuruṣa，依離貪而滅）
+  - 「無餘」同時修飾後列諸詞（捨、捨離、解脫、無著）
+  preferred: 無餘離貪與滅（asesa 修飾 virāga-nirodha 並列複合詞）
+  confidence: 0.7
+  reason: 巴利複合詞 asesavirāganirodho 可解為無餘的離貪及滅，或由無餘離貪而致的滅；語義接近但句法切分有別。
+- type: lexical
+  segment: sn56.11:9.1
+  source_span: pajāya
+  candidates:
+  - 眾生
+  - 世代／群生
+  preferred: 眾生
+  confidence: 0.7
+  reason: pajā 兼有後代、世代、群生、眾生之義，此處與 sadevamanussāya 連用，漢譯多以「眾生」統攝。
+- type: variant
+  segment: sn56.11:9.1
+  source_span: ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ
+  candidates:
+  - 帶引語標記 ’ti（直接引述）
+  - 不帶 ’ti（abhisambuddho paccaññāsiṁ，bj、sya-all、km）
+  preferred: 帶引語標記 ’ti（直接引述）
+  confidence: 0.85
+  reason: 主底本與 10.1 皆有 ’ti；有無 ’ti 不改變核心命題，僅涉直接／間接引語形式。
+- type: variant
+  segment: sn56.11:10.3
+  source_span: akuppā me vimutti
+  candidates:
+  - 不壞解脫（vimutti）
+  - 不壞心解脫（cetovimutti）
+  preferred: 不壞解脫（vimutti）
+  confidence: 0.7
+  reason: bj 與 pts1ed 作 cetovimutti（心解脫），主底本與 lexicon 所收詞條為 vimutti（不壞解脫）。
+- type: grammatical
+  segment: sn56.11:12.5
+  source_span: tāvatiṁsā devā …pe…
+  candidates:
+  - 展開範圍包含「揚聲宣告：『此無上法輪……』」及承接下一段的「聽聞了三十三天的聲音後，」（同樣適用於 12.6–12.9）
+  - 展開範圍僅止於「揚聲宣告：『此無上法輪……』」，各天段首的「聽聞了……的聲音後」在底本已省略
+  preferred: 展開範圍包含「揚聲宣告：『此無上法輪……』」及承接下一段的「聽聞了三十三天的聲音後，」（同樣適用於 12.6–12.9）
+  confidence: 0.75
+  reason: sn56.11:12.6 與 12.10 段首皆無「聽聞了……的聲音後」，且 12.10 本身無 …pe…；將承接句納入 12.5–12.9 的 …pe… 展開，可完整保留各天遞相傳聲的命題而不致在 12.10 斷裂。
+- type: variant
+  segment: sn56.11:13.1
+  source_span: tena layena
+  candidates:
+  - 保留 tena layena（那一瞬息）
+  - 省略 tena layena（僅保留 tena khaṇena tena muhuttena）
+  preferred: 保留 tena layena（那一瞬息）
+  confidence: 0.75
+  reason: 異讀註明 tena layena 見於 si、sya-all、km 寫本；主底本收錄此詞，故予保留。
+new_terms:
+- lemma: pothujjanika
+  provisional_rendering: 凡夫的
+  segment: sn56.11:2.3
+  reason: derived from puthujjana（凡夫），與聖者（ariya）相對之技術詞，lexicon 尚未收錄。
+- lemma: anariya
+  provisional_rendering: 非聖的
+  segment: sn56.11:2.3
+  reason: 與 ariya 相對之評價性術語，lexicon 僅收 ariyasacca、ariya aṭṭhaṅgika magga 等詞，未單收 ariya / anariya。
+- lemma: veyyākaraṇa
+  provisional_rendering: 解說
+  segment: sn56.11:11.1
+  reason: 指經教中之說法、解說或記說（亦為九分／十二分教之一），lexicon 尚未收錄。
+- lemma: brahmaloka
+  provisional_rendering: 梵天世界
+  segment: sn56.11:13.1
+  reason: 宇宙論界域專詞，lexicon 僅收 Brahmā（梵天）與 brahmakāyikā devā（梵眾天），未收 brahmaloka。
+- lemma: devānubhāva
+  provisional_rendering: 天威
+  segment: sn56.11:13.2
+  reason: 指諸天之威神力（deva + anubhāva），lexicon 尚未收錄。

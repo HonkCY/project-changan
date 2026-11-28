@@ -1,0 +1,35 @@
+run_id: 20261128T141125Z_critic_gemini-4-hydrogen-high_post-final
+unit: sn56.11
+role: critic
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+versions:
+  spec: '0.2'
+  rules: '0.4'
+  lexicon: '0.3'
+inputs:
+  source: sn56.11
+  style_profile: docs/kumarajiva-style-profile.md
+  parallels:
+  - sa379
+  layer_b: 20261128T135518Z_literal_gemini-4-hydrogen-high_v0.4
+  target: final:post-profile
+  target_role: literary
+prompt_sha256: 00f1f368e100755ef03b366d4a16d5e9d709d114286f779e10b036384ac231e1
+repo:
+  commit: 7156e3b157787d34cc449e372100d7f2961f20f8
+  dirty: true
+timestamp: '2026-11-28T14:11:25.443601+00:00'
+duration_seconds: 116.242729414
+usage:
+  input_tokens: 39173
+  output_tokens: 25411
+  thinking_tokens: 23501
+  cache_read_tokens: 0
+  total_tokens: 64584
+agy_conversation_id: 845ddd56-0d5c-434f-8ea0-1d48bd0d8b9f
+valid: true
+validation_errors: []
+notes: null
