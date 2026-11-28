@@ -1,2 +1,14 @@
 # sn22.59 決策紀錄（spec §10、§13）
 # by: coordinator（Claude Opus 5.5）| human（Honk）
+
+- date: 2026-11-28
+  by: coordinator
+  stage: adjudication of critic x1r
+  refs: [20261128T150620Z_revise_gemini-4-hydrogen-high_x1, 20261128T150819Z_critic_gemini-4-hydrogen-high_x1r]
+  decision: critic 四項成立，交第二輪修潤。
+  notes:
+    - "2.2–2.4（substantive）：「色亦可得如願」主體錯位。labbhetha ca rūpe 是「人能否於色隨其所願」。可參照雜阿含 34「不應於色病、苦生，亦不得於色欲令如是、不令如是」的「於色」句式；R9 話題先行在此不適用。"
+    - "6.6 等：「若無常、苦，是變易法」斷句易誤讀；三者是同一條件內的並列謂語。"
+    - "11.2–11.3：「便生智知『已解脫』，了知」黏滯；可作「解脫已，知已解脫，自知：『我生已盡……』」（句型庫 P08）。"
+    - "12.3：「當說此法時」改「說是法時」（lexicon v0.5 veyyākaraṇa；十誦律 T23n1435_p0448c）。"
+    - "五蘊逐一完整重複是 Q1（口傳公式壓縮）的典型例子；本輪依 spec §4 照留，不壓縮。"

@@ -240,10 +240,17 @@ def agy_version() -> str | None:
 
 # ── 解析與驗證 ─────────────────────────────────────────────
 
+PAIRED_QUOTES = re.compile(r'^(\s*[\w-]+:\s*)"([^"\n]*)"\s*[/／]\s*"([^"\n]*)"\s*$', re.M)
+
+
 def extract_yaml(text: str):
     blocks = re.findall(r"```ya?ml\s*\n(.*?)```", text, flags=re.S)
     body = max(blocks, key=len) if blocks else text
-    return yaml.safe_load(body)
+    try:
+        return yaml.safe_load(body)
+    except yaml.YAMLError:
+        # workers quoting two verse lines write  key: "a" / "b"  — join them into one string
+        return yaml.safe_load(PAIRED_QUOTES.sub(lambda m: f'{m.group(1)}"{m.group(2)} / {m.group(3)}"', body))
 
 
 def validate(role: str, out, seg_ids: list[str]) -> list[str]:
@@ -343,6 +350,22 @@ def cmd_check(a):
     return 0 if not errs else 1
 
 
+def cmd_reparse(a):
+    """Re-extract output.yaml from response.md (after parser fixes) and re-validate."""
+    d = run_dir(a.unit, a.run_id)
+    meta = load_yaml(d / "meta.yaml")
+    u = load_yaml(unit_dir(a.unit) / "unit.yaml")
+    seg_ids = list(source_segments(u["source"]["text"])[0].keys())
+    out = extract_yaml((d / "response.md").read_text(encoding="utf-8"))
+    errs = validate(meta["role"], out, seg_ids)
+    (d / "output.yaml").write_text(yaml.safe_dump(out, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
+    meta["valid"], meta["validation_errors"] = not errs, errs
+    meta["notes"] = (meta.get("notes") or "") + " [reparsed after parser fix]"
+    (d / "meta.yaml").write_text(yaml.safe_dump(meta, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    print("OK" if not errs else "\n".join(errs))
+    return 0 if not errs else 1
+
+
 def cmd_render(a):
     d = run_dir(a.unit, a.run_id)
     meta, out = load_yaml(d / "meta.yaml"), load_yaml(d / "output.yaml")
@@ -375,7 +398,7 @@ def main():
     r.add_argument("--timeout", type=int, default=900)
     r.set_defaults(fn=cmd_run)
 
-    for name, fn in (("check", cmd_check), ("render", cmd_render)):
+    for name, fn in (("check", cmd_check), ("render", cmd_render), ("reparse", cmd_reparse)):
         c = sub.add_parser(name)
         c.add_argument("run_id")
         c.add_argument("--unit", required=True)

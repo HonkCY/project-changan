@@ -2,7 +2,7 @@
 # status: provisional（暫定，試點後檢討）| adopted（coordinator 正式採用）| contested（待裁決）
 # worker 不得自行修改本檔；新術語請列入輸出的 new_terms。
 # v0.2 起選詞依 rules R5：在義理不變的前提下，以「羅什會怎麼譯」為準，美感優先於字面精確。
-version: "0.4"
+version: "0.5"
 spec_version: "0.2"
 updated: 2026-11-28
 
@@ -13,6 +13,7 @@ defaults:
     - {version: "0.2", date: 2026-11-28, by: coordinator, change: 依 R5 改採羅什式選詞，見 rules/CHANGELOG.md}
     - {version: "0.3", date: 2026-11-28, by: human, change: Honk 審定羅什 corpus 待審清單 L1–L8，見 docs/lexicon-review-queue.md}
     - {version: "0.4", date: 2026-11-28, by: human, change: "vitakka／vicāra 定為「思／察」（初禪公式「有思有察」）"}
+    - {version: "0.5", date: 2026-11-28, by: coordinator, change: "Phase 0 擴展試跑（SN 22.59、SN 6.1、Dhp 1–20）所需術語，暫定；三條待 Honk 確認（amata、Sahampati、bhante）"}
 
 terms:
 
@@ -591,3 +592,77 @@ terms:
     examples: []
     status: adopted
 
+  # ── 五蘊與無我（SN 22.59，lexicon v0.5 暫定）────────────
+  - {lemma: rūpa, canonical: 色, examples: [sn22.59:2.1], status: provisional}
+  - {lemma: vedanā, canonical: 受, examples: [sn22.59:3.1], status: provisional}
+  - {lemma: saññā, canonical: 想, examples: [sn22.59:4.1], status: provisional}
+  - {lemma: saṅkhārā, canonical: 行, semantic_notes: "五蘊之「行」；sn6.1 的 sabbasaṅkhārasamatha 作「一切行止息」。", examples: [sn22.59:5.1], status: provisional}
+  - {lemma: viññāṇa, canonical: 識, examples: [sn22.59:6.1], status: provisional}
+  - lemma: anattā / attā
+    canonical: 無我 / 我
+    forbidden: [自我]
+    semantic_notes: "attā 一律作「我」；「自我」帶現代心理學意涵，不用。"
+    examples: [sn22.59:2.1]
+    status: provisional
+  - {lemma: nicca / anicca, canonical: 常 / 無常, examples: [sn22.59:6.2], status: provisional}
+  - lemma: vipariṇāmadhamma
+    canonical: 變易法
+    historical_notes: "阿含常用（雜阿含 74 次）；羅什語料未見。"
+    status: provisional
+  - lemma: sutavā ariyasāvaka
+    canonical: 多聞聖弟子
+    historical_notes: "中阿含 206、雜阿含 173 次；羅什語料只作「聖弟子」。"
+    status: provisional
+  - {lemma: nibbidā / nibbindati, canonical: 厭離 / 生厭, historical_notes: "羅什「厭離」111、「生厭」103 次。", status: provisional}
+  - {lemma: āsava, canonical: 漏, status: provisional}
+  - {lemma: brahmacariya, canonical: 梵行, status: provisional}
+  - lemma: itthatta
+    canonical: （依句型庫 P08 作「不受後有」）
+    forbidden: [此存在狀態]
+    status: provisional
+  - {lemma: veyyākaraṇa, canonical: 法, semantic_notes: "「當說是法時」一類句式中譯「法」（十誦律「說是法時」T23n1435_p0448c）。", status: provisional}
+
+  # ── 梵天勸請（SN 6.1，lexicon v0.5 暫定）────────────
+  - lemma: amata
+    canonical: 甘露
+    variants: [不死]
+    semantic_notes: "amatassa dvārā 作「甘露門」。"
+    historical_notes: "羅什 130 次（「能開甘露門」T09n0262_p0024c05），阿含亦常用；「不死門」不見於任何語料。"
+    status: contested
+    pending_honk: true
+  - lemma: Sahampati
+    canonical: 娑婆世界主梵天
+    variants: [梵天]
+    forbidden: [娑漢波提]
+    historical_notes: "羅什作「娑婆世界主梵天王」（T09n0262_p0002a18）。worker 自造「娑漢波提」不見於任何語料。首次出現用全稱，其後可簡稱「梵天」。"
+    status: contested
+    pending_honk: true
+  - lemma: bhante（稱呼佛陀）
+    canonical: 世尊
+    variants: []
+    forbidden: [大德]
+    semantic_notes: "比丘、天人直接稱呼佛陀時作「世尊」；「大德」在羅什譯典中用於稱呼比丘（如「大德須菩提」），不用於佛陀。比丘之間的 bhante／āvuso 另議。"
+    status: contested
+    pending_honk: true
+  - {lemma: idappaccayatā paṭiccasamuppāda, canonical: 此緣性、緣起, semantic_notes: "首次出現附譯注。", status: provisional}
+  - {lemma: upadhi, canonical: 依, semantic_notes: "sabbūpadhipaṭinissagga 作「捨離一切依」。", status: provisional}
+  - {lemma: ālaya, canonical: 執著, variants: [樂著], status: provisional}
+  - {lemma: sugata, canonical: 善逝, status: provisional}
+  - {lemma: arahant sammāsambuddha, canonical: 阿羅漢、正等覺, status: provisional}
+  - {lemma: buddhacakkhu, canonical: 佛眼, historical_notes: "「我以佛眼觀」T09n0262_p0009b25。", status: provisional}
+  - {lemma: brahmaloka, canonical: 梵天界, variants: [梵界], status: provisional}
+  - {lemma: indriya, canonical: 根, status: provisional}
+  - {lemma: saddhā, canonical: 信, status: provisional}
+
+  # ── 法句雙品（Dhp 1–20，lexicon v0.5 暫定）────────────
+  - {lemma: mano / citta, canonical: 意 / 心, semantic_notes: "同篇並出時區分；Dhp 1–2 mano 作「意」。", status: provisional}
+  - {lemma: vera / avera, canonical: 怨 / 無怨, status: provisional}
+  - {lemma: subha / asubha, canonical: 淨 / 不淨, status: provisional}
+  - {lemma: vīriya, canonical: 精進, status: provisional}
+  - {lemma: kāsāva, canonical: 袈裟, status: provisional}
+  - {lemma: sīla, canonical: 戒, status: provisional}
+  - {lemma: rāga, canonical: 貪, variants: [貪欲], status: provisional}
+  - {lemma: pāpa / puñña, canonical: 惡 / 福, status: provisional}
+  - {lemma: duggati / sugati, canonical: 惡趣 / 善趣, status: provisional}
+  - {lemma: sāmañña, canonical: 沙門分, status: provisional}
+  - {lemma: thera, canonical: 長老, status: provisional}

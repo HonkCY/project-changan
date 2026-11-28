@@ -1,2 +1,14 @@
 # sn6.1 決策紀錄（spec §10、§13）
 # by: coordinator（Claude Opus 5.5）| human（Honk）
+
+- date: 2026-11-28
+  by: coordinator
+  stage: adjudication of critic x1r
+  refs: [20261128T150600Z_revise_gemini-4-hydrogen-high_x1, 20261128T150947Z_critic_gemini-4-hydrogen-high_x1r]
+  decision: critic 所列全數成立，交第二輪修潤；另依 lexicon v0.5 修正譯名。
+  notes:
+    - "9.2、9.4（substantive，polarity）：「有不見後世罪過而生怖畏者」否定錯置。原文是「有人見後世與罪過之可怖，有人不見」，第二項應為「不見……可怖」。"
+    - "譯名（lexicon v0.5，暫定、待 Honk 確認）：amata 作「甘露」（甘露門）；Sahampati 首次作「娑婆世界主梵天」，其後「梵天」；梵天稱呼佛陀的 bhante 作「世尊」，不作「大德」。"
+    - "梵天七言偈（6.x、7.x）：清楚優先於句長整齊。6.1–6.2 須讓「不淨法」成為「現」的主語；6.4 要看得出是「聽聞無垢者所覺之法」；7.3–7.4 的呼格與「離憂」不要壓成難解的四字。"
+    - "11.1：「世尊已為我聽許說法」易讀成梵天受許說法；原意是世尊已答應說法。"
+    - "1.5–1.6：「耽喜」非自然漢語；3.x 世尊偈「精微」「深細」重複、「暗聚所覆蔽」主語不明；1.4 單出「微細」斷氣；10.3「善熟」生硬。"
