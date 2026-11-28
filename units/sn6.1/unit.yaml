@@ -2,7 +2,7 @@ unit: sn6.1
 title_pli: Brahmāyācanasutta
 title_zh_provisional: 梵天勸請經
 test_type: 敘事型  # Phase 0 擴展試跑
-status: in_progress
+status: accepted      # Phase 0 擴展試跑；見 final/
 source:
   text: sn6.1
   manifest: sources/manifest.yaml

@@ -2,7 +2,7 @@ unit: sn22.59
 title_pli: Anattalakkhaṇasutta
 title_zh_provisional: 無我相經
 test_type: 問答型  # Phase 0 擴展試跑
-status: in_progress
+status: accepted      # Phase 0 擴展試跑；見 final/
 source:
   text: sn22.59
   manifest: sources/manifest.yaml
