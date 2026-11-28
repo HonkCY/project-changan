@@ -147,6 +147,10 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
     if role in LITERARY_ROLES + ("critic",) and profile.exists():
         parts.append(section("鳩摩羅什 style profile（只學寫法，不學義理）", profile.read_text(encoding="utf-8")))
         inputs["style_profile"] = "docs/kumarajiva-style-profile.md"
+        bank = ROOT / "docs" / "kumarajiva-pattern-bank.md"
+        if bank.exists():
+            parts.append(section("羅什句型庫（遇到這些公式時的預設寫法）", bank.read_text(encoding="utf-8")))
+            inputs["pattern_bank"] = "docs/kumarajiva-pattern-bank.md"
     parts.append(section(f"底本 {u['source']['text']}（巴利，segment id<TAB>原文）", fmt_source(segs, variants)))
 
     if role in ("literal", "critic"):

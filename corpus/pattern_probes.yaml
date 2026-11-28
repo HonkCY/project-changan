@@ -1,0 +1,147 @@
+# 句型庫探針：早期佛典常見公式 → 在羅什語料與阿含中搜尋的漢譯寫法（正規表示式）
+# 用於 scripts/corpus_patterns.py；結果寫入 corpus/stats/patterns.json，供 docs/kumarajiva-pattern-bank.md 引用。
+formulas:
+  - id: F01
+    name: 開經
+    pali: "Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā X viharati Y."
+    probes:
+      如是我聞一時佛住: "如是我聞[：，]?一時[，]?佛住"
+      如是我聞一時佛在: "如是我聞[：，]?一時[，]?佛在"
+      如是我聞一時世尊: "如是我聞[：，]?一時[，]?(世尊|婆伽婆)"
+      聞如是一時佛遊: "聞如是[：，]?一時[，]?佛遊"
+  - id: F02
+    name: 告比丘與應諾
+    pali: "Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ."
+    probes:
+      爾時世尊告諸比丘: "爾時[，]?世尊告諸比丘"
+      爾時佛告諸比丘: "爾時[，]?佛告諸比丘"
+      佛告比丘: "佛告(諸)?比丘"
+      諸比丘白佛言唯然: "唯然[，]?世尊"
+  - id: F03
+    name: 來詣、禮足、坐一面
+    pali: "upasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi."
+    probes:
+      頭面禮足却住一面: "頭面禮(佛)?足[，]?(却|退)住一面"
+      頭面禮足却坐一面: "頭面禮(佛)?足[，]?(却|退)坐一面"
+      稽首禮足退坐一面: "稽首(佛足|禮足)[，]?退坐一面"
+      往詣佛所: "往詣佛所"
+      到佛所: "到佛所"
+  - id: F04
+    name: 白佛言／問
+    pali: "Ekamantaṁ nisinno … bhagavantaṁ etadavoca."
+    probes:
+      而白佛言: "而白佛言"
+      白佛言世尊: "白佛言[：，「]*世尊"
+      作是言: "作是言"
+  - id: F05
+    name: 結尾歡喜
+    pali: "Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandun."
+    probes:
+      佛說是經已: "佛說(是|此)經已"
+      歡喜奉行: "歡喜奉行"
+      聞佛所說歡喜: "聞佛所說[，]?(皆大)?歡喜"
+      信受奉行: "信受奉行"
+      作禮而去: "作禮而去"
+  - id: F06
+    name: 設問「於意云何」與答
+    pali: "Taṁ kiṁ maññatha, bhikkhave … “No hetaṁ, bhante.”"
+    probes:
+      於意云何: "於(汝)?意云何"
+      不也世尊: "不也[，]?世尊"
+      如是世尊: "如是[，]?世尊"
+  - id: F07
+    name: 無常故苦、苦故無我
+    pali: "Rūpaṁ niccaṁ vā aniccaṁ vā? Aniccaṁ, bhante. Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā?"
+    probes:
+      無常故苦: "無常故苦"
+      苦故無我: "苦故無我"
+      色無常: "色(是)?無常"
+      若無常即是苦: "(若|所)無常(者)?[，]?(即是|是)苦"
+  - id: F08
+    name: 證悟宣言
+    pali: "Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā."
+    probes:
+      我生已盡梵行已立: "(我)?生已盡[，]?梵行已立"
+      所作已辦: "所作已辦"
+      不受後有: "不受後有"
+      更不受後有: "更不受後有"
+  - id: F09
+    name: 法眼淨
+    pali: "virajaṁ vītamalaṁ dhammacakkhuṁ udapādi"
+    probes:
+      遠塵離垢得法眼淨: "遠塵離垢[，]?(於諸法中)?得法眼淨"
+      諸法中法眼生: "諸法中[，]?法眼生"
+  - id: F10
+    name: 默然許可
+    pali: "Adhivāsesi bhagavā tuṇhībhāvena."
+    probes:
+      默然許之: "默然(而)?許之"
+      默然受請: "默然受(請|之)"
+  - id: F11
+    name: 禮佛右繞而去
+    pali: "uṭṭhāyāsanā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā pakkāmi"
+    probes:
+      繞佛三匝: "(繞|遶)佛三(匝|帀)"
+      禮佛而去: "禮佛而(去|退)"
+      從座起: "(即)?從座起"
+  - id: F12
+    name: 列舉設問「何等為N」
+    pali: "Pañcime, bhikkhave … Katame pañca?"
+    probes:
+      何等為: "何等為"
+      何謂為: "何謂為"
+      云何為: "云何為"
+  - id: F13
+    name: 譬喻起首
+    pali: "Seyyathāpi, bhikkhave …"
+    probes:
+      譬如: "譬如"
+      猶如: "猶如"
+      喻如: "喻如"
+  - id: F14
+    name: 獨處思惟
+    pali: "rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi"
+    probes:
+      獨處思惟: "獨(一)?(處|坐)[^，。]{0,4}思惟"
+      作是念: "作是念"
+      心生是念: "心(生|作)是念"
+  - id: F15
+    name: 讚嘆希有
+    pali: "Acchariyaṁ, bhante, abbhutaṁ, bhante."
+    probes:
+      希有世尊: "希有[，]?世尊"
+      未曾有: "(得)?未曾有"
+  - id: F16
+    name: 皈依
+    pali: "Esāhaṁ bhagavantaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca."
+    probes:
+      歸依佛歸依法: "歸(依|命)佛[，、]?歸(依|命)法"
+      盡形壽: "盡形壽"
+      優婆塞: "優婆塞"
+  - id: F17
+    name: 善說法
+    pali: "Svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko"
+    probes:
+      現法: "現(在)?法中"
+      善說: "善說"
+  - id: F18
+    name: 初禪公式
+    pali: "vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharati"
+    probes:
+      離欲惡不善法: "離(諸)?欲[、，]?惡不善法"
+      有覺有觀: "有覺有觀"
+      離生喜樂: "離生喜樂"
+      入初禪: "入初禪"
+  - id: F19
+    name: 出家受具
+    pali: "Labheyyāhaṁ, bhante, bhagavato santike pabbajjaṁ, labheyyaṁ upasampadaṁ."
+    probes:
+      善來比丘: "善來[，]?比丘"
+      出家受具足: "出家[，]?受具足"
+      鬚髮自落: "鬚髮自落"
+  - id: F20
+    name: 天人傳聲
+    pali: "bhummā devā saddamanussāvesuṁ …"
+    probes:
+      高聲大聲唱言: "高聲大聲唱"
+      唱言: "唱言"
