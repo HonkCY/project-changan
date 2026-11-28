@@ -64,11 +64,12 @@ def load_work(work: str) -> dict[str, str]:
 
 def load_changan() -> dict[str, dict[str, str]]:
     out = {}
-    for f in sorted((ROOT / "units").glob("*/final/final.yaml")):
+    for f in sorted((ROOT / "units").glob("*/final/*.yaml")):
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
         text = "".join(p["text"] for p in d["passages"])
         text = re.sub(r"[〔〕]", "", text)
-        out[f"changan:{d['unit']}"] = {"prose": text, "verse": ""}
+        label = d["unit"] if f.stem == "final" else f"{d['unit']}-{f.stem}"
+        out[f"changan:{label}"] = {"prose": text, "verse": ""}
     return out
 
 

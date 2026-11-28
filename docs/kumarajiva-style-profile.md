@@ -135,7 +135,13 @@
 | R14 不夾注 | K8 | 維持現行（譯注在 notes） |
 | Q1 重複壓縮 | K2 | 見下 |
 
-### Q1 建議（待 Honk 決定）
+### Q1 現況（2026-11-28）
+
+Honk 決定暫時維持 C（不寫死政策），但研究方向明確偏向壓縮，並要求區分 semantic compression（不允許）與
+formulaic / oral-formula compression（可研究）。詳見 docs/phase0-kumarajiva-corpus.md「Q1 補充」。
+以下為 coordinator 先前的建議，保留作為研究起點。
+
+### Q1 建議（coordinator 原提案）
 
 羅什的作法是 K2 所說的「保留框架，壓縮框架內的機械性重複」。建議長安採 **B 的受限版**：
 

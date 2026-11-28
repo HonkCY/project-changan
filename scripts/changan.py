@@ -6,6 +6,7 @@
   scripts/changan.py run literary --unit sn56.11 --model ... --layer-b <run_id>
   scripts/changan.py run critic   --unit sn56.11 --model ... --target <run_id> [--layer-b <run_id>]
   scripts/changan.py run revise   --unit sn56.11 --model ... --target <layer_c_run> --critic <critic_run> --layer-b <run_id>
+  scripts/changan.py run profile  --unit sn56.11 --model ... --target final --layer-b <run_id>
   scripts/changan.py check <run_id> --unit sn56.11      # 重新驗證既有輸出
   scripts/changan.py render <run_id> --unit sn56.11     # 印出可讀譯文
 
@@ -30,8 +31,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-ROLES = ("literal", "literary", "critic", "revise")
-LITERARY_ROLES = ("literary", "revise")
+ROLES = ("literal", "literary", "critic", "revise", "profile")
+LITERARY_ROLES = ("literary", "revise", "profile")
 
 
 # ── 讀取專案資料 ────────────────────────────────────────────
@@ -84,6 +85,22 @@ def git_state() -> dict:
 
 # ── 組 prompt ──────────────────────────────────────────────
 
+def target_output(unit: str, target: str) -> str:
+    """Output YAML of a run, or of an accepted text (target 'final' or 'final:<name>')."""
+    if target == "final" or target.startswith("final:"):
+        name = target.split(":", 1)[1] if ":" in target else "final"
+        d = load_yaml(unit_dir(unit) / "final" / f"{name}.yaml")
+        keep = {k: d[k] for k in ("passages", "notes") if k in d}
+        return yaml.safe_dump(keep, allow_unicode=True, sort_keys=False, width=1000)
+    return (run_dir(unit, target) / "output.yaml").read_text(encoding="utf-8")
+
+
+def target_role(unit: str, target: str) -> str:
+    if target == "final" or target.startswith("final:"):
+        return "literary"
+    return load_yaml(run_dir(unit, target) / "meta.yaml")["role"]
+
+
 def fmt_source(segs: dict, variants: dict) -> str:
     lines = []
     for k, v in segs.items():
@@ -107,6 +124,10 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
     parts.append(section("長安計畫 spec（必須遵守）", (ROOT / "spec.md").read_text(encoding="utf-8")))
     parts.append(section("操作細則 rules", (ROOT / "rules" / "operational-rules.md").read_text(encoding="utf-8")))
     parts.append(section("術語表 lexicon", (ROOT / "lexicon" / "lexicon.yaml").read_text(encoding="utf-8")))
+    profile = ROOT / "docs" / "kumarajiva-style-profile.md"
+    if role in LITERARY_ROLES + ("critic",) and profile.exists():
+        parts.append(section("鳩摩羅什 style profile（只學寫法，不學義理）", profile.read_text(encoding="utf-8")))
+        inputs["style_profile"] = "docs/kumarajiva-style-profile.md"
     parts.append(section(f"底本 {u['source']['text']}（巴利，segment id<TAB>原文）", fmt_source(segs, variants)))
 
     if role in ("literal", "critic"):
@@ -124,13 +145,23 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
                              (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
         inputs["layer_b"] = layer_b
 
+    if role == "profile":
+        if not (target and layer_b):
+            sys.exit("profile 需要 --target 與 --layer-b")
+        parts.append(section(f"Layer B 語義基線（run {layer_b}）",
+                             (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
+        parts.append(section(f"待重潤的 pre-profile baseline（{target}）", target_output(unit, target)))
+        dec = unit_dir(unit) / "decisions.yaml"
+        if dec.exists():
+            parts.append(section("人類審閱與 coordinator 裁定（decisions.yaml）", dec.read_text(encoding="utf-8")))
+        inputs.update({"layer_b": layer_b, "target": target})
+
     if role == "revise":
         if not (target and critic and layer_b):
             sys.exit("revise 需要 --target、--critic、--layer-b")
         parts.append(section(f"Layer B 語義基線（run {layer_b}）",
                              (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
-        parts.append(section(f"待修潤的 Layer C（run {target}）",
-                             (run_dir(unit, target) / "output.yaml").read_text(encoding="utf-8")))
+        parts.append(section(f"待修潤的 Layer C（{target}）", target_output(unit, target)))
         parts.append(section(f"審查報告（run {critic}）",
                              (run_dir(unit, critic) / "output.yaml").read_text(encoding="utf-8")))
         dec = unit_dir(unit) / "decisions.yaml"
@@ -141,16 +172,15 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
     if role == "critic":
         if not target:
             sys.exit("critic 需要 --target")
-        tmeta = load_yaml(run_dir(unit, target) / "meta.yaml")
-        kind = "Layer C 文學譯文" if tmeta["role"] in LITERARY_ROLES else "Layer B 語義譯文"
-        if layer_b and tmeta["role"] in LITERARY_ROLES:
+        trole = target_role(unit, target)
+        kind = "Layer C 文學譯文" if trole in LITERARY_ROLES else "Layer B 語義譯文"
+        if layer_b and trole in LITERARY_ROLES:
             parts.append(section(f"參考：Layer B 語義基線（run {layer_b}）",
                                  (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
             inputs["layer_b"] = layer_b
-        parts.append(section(f"待審譯文：{kind}（run {target}）",
-                             (run_dir(unit, target) / "output.yaml").read_text(encoding="utf-8")))
+        parts.append(section(f"待審譯文：{kind}（{target}）", target_output(unit, target)))
         inputs["target"] = target
-        inputs["target_role"] = tmeta["role"]
+        inputs["target_role"] = trole
 
     parts.append("\n\n請依你的角色說明完成任務，只輸出一個 ```yaml 區塊。不要使用任何工具，不要讀寫檔案。\n")
     return "".join(parts), inputs
