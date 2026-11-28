@@ -1,0 +1,28 @@
+# 同經異譯文體標註任務（prompts/style-annotator.md）
+# 每個 job：同一品（或全經）的羅什譯與對照譯本。chapter 以品名序號（1 起算）或 all 指定。
+model: gemini-4-hydrogen-high
+jobs:
+  # 維摩詰經：三譯皆 14 品，依序對齊
+  - {id: vima-01, kumarajiva: {work: T0475, chapter: 1}, others: [{work: T0474, chapter: 1, translator: 支謙}, {work: T0476, chapter: 1, translator: 玄奘}]}
+  - {id: vima-02, kumarajiva: {work: T0475, chapter: 2}, others: [{work: T0474, chapter: 2, translator: 支謙}, {work: T0476, chapter: 2, translator: 玄奘}]}
+  - {id: vima-03, kumarajiva: {work: T0475, chapter: 3}, others: [{work: T0474, chapter: 3, translator: 支謙}, {work: T0476, chapter: 3, translator: 玄奘}]}
+  - {id: vima-04, kumarajiva: {work: T0475, chapter: 4}, others: [{work: T0474, chapter: 4, translator: 支謙}, {work: T0476, chapter: 4, translator: 玄奘}]}
+  - {id: vima-05, kumarajiva: {work: T0475, chapter: 5}, others: [{work: T0474, chapter: 5, translator: 支謙}, {work: T0476, chapter: 5, translator: 玄奘}]}
+  - {id: vima-06, kumarajiva: {work: T0475, chapter: 6}, others: [{work: T0474, chapter: 6, translator: 支謙}, {work: T0476, chapter: 6, translator: 玄奘}]}
+  - {id: vima-07, kumarajiva: {work: T0475, chapter: 7}, others: [{work: T0474, chapter: 7, translator: 支謙}, {work: T0476, chapter: 7, translator: 玄奘}]}
+  - {id: vima-08, kumarajiva: {work: T0475, chapter: 8}, others: [{work: T0474, chapter: 8, translator: 支謙}, {work: T0476, chapter: 8, translator: 玄奘}]}
+  - {id: vima-09, kumarajiva: {work: T0475, chapter: 9}, others: [{work: T0474, chapter: 9, translator: 支謙}, {work: T0476, chapter: 9, translator: 玄奘}]}
+  - {id: vima-10, kumarajiva: {work: T0475, chapter: 10}, others: [{work: T0474, chapter: 10, translator: 支謙}, {work: T0476, chapter: 10, translator: 玄奘}]}
+  - {id: vima-11, kumarajiva: {work: T0475, chapter: 11}, others: [{work: T0474, chapter: 11, translator: 支謙}, {work: T0476, chapter: 11, translator: 玄奘}]}
+  - {id: vima-12, kumarajiva: {work: T0475, chapter: 12}, others: [{work: T0474, chapter: 12, translator: 支謙}, {work: T0476, chapter: 12, translator: 玄奘}]}
+  - {id: vima-13, kumarajiva: {work: T0475, chapter: 13}, others: [{work: T0474, chapter: 13, translator: 支謙}, {work: T0476, chapter: 13, translator: 玄奘}]}
+  - {id: vima-14, kumarajiva: {work: T0475, chapter: 14}, others: [{work: T0474, chapter: 14, translator: 支謙}, {work: T0476, chapter: 14, translator: 玄奘}]}
+  # 法華經：依品名配對
+  - {id: lotus-xu, kumarajiva: {work: T0262, chapter: 1}, others: [{work: T0263, chapter: 1, translator: 竺法護}]}
+  - {id: lotus-fangbian, kumarajiva: {work: T0262, chapter: 2}, others: [{work: T0263, chapter: 2, translator: 竺法護}]}
+  - {id: lotus-xinjie, kumarajiva: {work: T0262, chapter: 4}, others: [{work: T0263, chapter: 4, translator: 竺法護}]}
+  - {id: lotus-huacheng, kumarajiva: {work: T0262, chapter: 7}, others: [{work: T0263, chapter: 7, translator: 竺法護}]}
+  # 小品般若：初品 ↔ 道行品
+  - {id: xiaopin-01, kumarajiva: {work: T0227, chapter: 1}, others: [{work: T0224, chapter: 1, translator: 支婁迦讖}]}
+  # 金剛經：全經
+  - {id: vajra, kumarajiva: {work: T0235, chapter: all}, others: [{work: T0236a, chapter: all, translator: 菩提流支}, {work: T0237, chapter: all, translator: 真諦}, {work: T0239, chapter: all, translator: 義淨}]}

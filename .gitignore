@@ -8,3 +8,5 @@ __pycache__/
 .claude/settings.local.json
 corpus/raw/
 corpus/raw.old/
+corpus/annotations/*/prompt.md
+corpus/annotations/*/response.md

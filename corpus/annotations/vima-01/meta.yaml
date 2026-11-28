@@ -1,0 +1,33 @@
+job: vima-01
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 佛國品第一
+    first_line: T14n0475_p0537a07
+    chars: 3269
+  支謙:
+    work: T0474
+    chapter: 佛國品第一
+    first_line: T14n0474_p0519a09
+    chars: 3092
+  玄奘:
+    work: T0476
+    chapter: 序品第一
+    first_line: T14n0476_p0557c07
+    chars: 4214
+timestamp: '2026-11-28T13:34:54.892786+00:00'
+duration_seconds: 62.047382914
+usage:
+  input_tokens: 20625
+  output_tokens: 13864
+  thinking_tokens: 10860
+  cache_read_tokens: 0
+  total_tokens: 34489
+status: SUCCESS
+verification:
+  verified: 13
+  unverified: 0
