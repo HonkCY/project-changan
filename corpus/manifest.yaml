@@ -7,7 +7,8 @@
 #   core      譯者歸屬可靠、文體代表性高，作為 style profile 的主要依據
 #   secondary 歸屬大致可靠但為合譯、論書或篇幅特殊，統計時分開報告
 #   excluded  歸屬存疑、非譯作或文體不具代表性，不納入
-# 歸屬判斷為初步分級，Phase 0 會再對照《出三藏記集》卷二所載羅什譯經目錄（T2145）核實。
+# 歸屬已對照《出三藏記集》卷二羅什譯經目錄（T55n2145_p0010c–0011a，35 部 294 卷）核實（2026-11-28）。
+# yulu: true = 見於祐錄；false = 未見，歸屬依後代經錄。
 
 source: CBETA API stable
 retrieved: null   # 由 fetch 腳本寫入 corpus/raw/manifest.lock.json
@@ -22,12 +23,12 @@ kumarajiva:
     - {work: T0366, title: 佛說阿彌陀經, genre: sutra-narrative}
     - {work: T0586, title: 思益梵天所問經, genre: sutra-dialogue}
     - {work: T0642, title: 佛說首楞嚴三昧經, genre: sutra-dialogue}
-    - {work: T0201, title: 大莊嚴論經, genre: narrative}
     - {work: T0208, title: 眾經撰雜譬喻, genre: narrative}
     - {work: T0389, title: 佛垂般涅槃略說教誡經, genre: sutra-sermon}
     - {work: T0614, title: 坐禪三昧經, genre: meditation-manual}
     - {work: T1646, title: 成實論, genre: abhidharma, note: 早期佛教術語的重要來源（非大乘論書）}
   secondary:
+    - {work: T0201, title: 大莊嚴論經, genre: narrative, yulu: false, note: 未見於祐錄，歸屬依後代經錄；敘事文體參考價值高，但不作主要證據}
     - {work: T1435, title: 十誦律, genre: vinaya-narrative, note: 與弗若多羅合譯；含大量早期敘事與四諦等術語}
     - {work: T1509, title: 大智度論, genre: treatise, note: 引用大量阿含經文，是早期術語對譯的重要證據；義理為大乘，須嚴守 doctrine firewall}
     - {work: T1564, title: 中論, genre: treatise}
@@ -42,6 +43,10 @@ kumarajiva:
     - {work: T0286, title: 十住經, genre: sutra-dialogue}
     - {work: T0454, title: 佛說彌勒下生成佛經, genre: sutra-narrative}
     - {work: T0456, title: 佛說彌勒大成佛經, genre: sutra-narrative}
+    - {work: T0464, title: 文殊師利問菩提經, genre: sutra-dialogue, yulu: true, note: 祐錄「菩提經」}
+    - {work: T0615, title: 菩薩訶色欲法經, genre: sermon, yulu: true}
+    - {work: T0650, title: 諸法無行經, genre: sutra-dialogue, yulu: true}
+    - {work: T1436, title: 十誦比丘波羅提木叉戒本, genre: vinaya, yulu: true}
   excluded:
     - {work: T1484, title: 梵網經, reason: 學界普遍視為漢地撰述}
     - {work: T0245, title: 佛說仁王般若波羅蜜經, reason: 學界普遍視為漢地撰述}
@@ -53,23 +58,19 @@ kumarajiva:
     - {work: T2047b, title: 龍樹菩薩傳, reason: 傳記，篇幅過小}
     - {work: T2048, title: 提婆菩薩傳, reason: 傳記，篇幅過小}
     - {work: T0250, title: 摩訶般若波羅蜜大明呪經, reason: 篇幅過小且歸屬存疑}
-  unverified:
-    # 歸屬待依《出三藏記集》核實，核實前不納入統計
+  not_in_yulu:
+    # 未見於祐錄，不納入統計
     - T0035
     - T0123
     - T0307
     - T0335
     - T0382
     - T0426
-    - T0464
     - T0484
-    - T0615
     - T0617
     - T0625
-    - T0650
     - T0703
     - T0988
-    - T1436
     - T1489
     - T1659
 

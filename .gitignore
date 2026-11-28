@@ -7,3 +7,4 @@ __pycache__/
 .gemini/
 .claude/settings.local.json
 corpus/raw/
+corpus/raw.old/

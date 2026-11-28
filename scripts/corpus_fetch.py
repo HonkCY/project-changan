@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fetch CBETA texts listed in corpus/manifest.yaml into corpus/raw/ (not tracked by git).
 
-Each juan becomes one JSONL file: {"line": "T09n0262_p0010c16", "kind": "prose"|"verse", "text": "..."}.
+Each juan becomes one JSONL file: {"line": "T09n0262_p0010c16", "kind": "prose"|"verse"|"preface", "text": "..."}.
+"head" = chapter/section titles. "preface" = text inside div-xu (prefaces by Chinese editors, e.g. 僧叡, 僧肇) — not translation, excluded from stats.
 CBETA's modern punctuation is kept (it is editorial, not original; stats must say so).
 
 Usage:
@@ -73,9 +74,14 @@ class JuanParser(HTMLParser):
         if not self.cur_line or not self._in("t"):
             return
         # skip headings, bylines, note anchors and other non-body text
-        if self._in("head") or self._in("byline") or self._in("noteAnchor") or self._in("juan"):
+        if self._in("byline") or self._in("noteAnchor") or self._in("juan"):
             return
-        kind = "verse" if self._in("lg") else "prose"
+        if self._in("div-xu"):
+            kind = "preface"
+        elif self._in("head"):
+            kind = "head"          # chapter titles (品名), used for alignment, excluded from stats
+        else:
+            kind = "verse" if self._in("lg") else "prose"
         key = f"{self.cur_line}|{kind}"
         if key not in self.rows:
             self.rows[key] = {"line": self.cur_line, "kind": kind, "text": ""}

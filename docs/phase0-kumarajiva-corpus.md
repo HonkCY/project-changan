@@ -54,5 +54,9 @@
 1. `docs/kumarajiva-style-profile.md`：羅什 style profile。每條特徵都有：描述、計量證據（與對照組比較）、
    2–3 則 CBETA 出處的短例證，以及對長安的操作建議。
 2. `corpus/stats/`：計量結果（可重現）。
-3. 依 profile 修訂 `rules/operational-rules.md`（v0.4）與 `lexicon/lexicon.yaml`，每條變更都引用 profile。
+3. 依 profile 修訂 `rules/operational-rules.md`（v0.4），每條變更都引用 profile。
+   - **術語變更不自動套用**（Honk 2026-11-28 指示）：lexicon 的換字（例如「五取蘊」是否改為羅什的「五受陰」）
+     整理成待審清單 `docs/lexicon-review-queue.md`，每條列出羅什用法、現行譯法、現代一般佛教徒的理解成本與建議，
+     由 Honk 逐條決定。羅什用法與現代可讀性（spec §3.3）衝突時，這正是需要人類判斷的取捨。
+   - 句法、節奏、格式等寫法層面的規則，由 coordinator 依證據直接修訂。
 4. 評估 SN 56.11 baseline 是否值得重潤。
