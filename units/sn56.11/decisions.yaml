@@ -20,3 +20,14 @@
   notes:
     - 9.1 漏譯 yāvakīvaṁ 的時間條件關係（minor/omission），修潤時必須補回。
     - 12.x「世間一切」宜回到「任何人」義（kenaci），屬 minor。
+
+- date: 2026-11-28
+  by: coordinator
+  stage: adjudication of revise r1 critic report
+  refs: [20261128T125806Z_revise_gemini-4-hydrogen-high_r1, 20261128T130034Z_critic_gemini-4-hydrogen-high_r1]
+  decision: r1 修潤成功（fidelity 5 / doctrine 5 / terminology 5 / style 4），critic 四項 style findings 全數成立，再修潤一輪。
+  notes:
+    - 三轉十二行相採單一句型的方向正確，保留；只需解決「於……於……」撞字與「諸比丘」夾在中間造成的停頓，十二句仍須同一句型。
+    - critic 建議的破折號句式（「——於此生眼」）不採用，破折號不合譯經體。
+    - 9.1「方其我」改掉；9.1 與 10.1 須保持前後呼應的對稱句式。
+    - 其餘段落（尤其 Honk 點名喜歡的 11.2、14.2）不動。
