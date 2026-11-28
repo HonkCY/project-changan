@@ -33,13 +33,17 @@ scripts/changan.py run literal  --unit sn56.11 --model gemini-4-hydrogen-high
 # Layer C（文學譯文），以某次 Layer B 為基線
 scripts/changan.py run literary --unit sn56.11 --model gemini-4-hydrogen-high --layer-b <run_id>
 # 獨立審查
-scripts/changan.py run critic   --unit sn56.11 --model gemini-4-neon-high --target <run_id> --layer-b <run_id>
+scripts/changan.py run critic   --unit sn56.11 --model gemini-4-hydrogen-high --target <run_id> --layer-b <run_id>
 # 閱讀輸出
 scripts/changan.py render <run_id> --unit sn56.11
 ```
 
 每次 run 都保存完整 prompt、原始回覆、結構化輸出與 provenance（模型、版本、輸入、git 狀態、用量）。
 
-## 底本授權
+## 授權
 
-巴利原文來自 SuttaCentral（CC0）；漢譯平行經文本來自 CBETA（CC BY-NC-SA 3.0 TW）。詳見 [`sources/README.md`](sources/README.md)。
+- 程式碼：MIT（[`LICENSE-MIT`](LICENSE-MIT)）
+- 譯文、lexicon 與專案文件：CC0 1.0（[`LICENSE-CC0`](LICENSE-CC0)）
+- 第三方底本依原授權：巴利原文來自 SuttaCentral（CC0）；漢譯平行經文本來自 CBETA（CC BY-NC-SA 3.0 TW），詳見 [`sources/README.md`](sources/README.md)。
+
+總覽見 [`LICENSE`](LICENSE)。

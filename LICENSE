@@ -1,0 +1,14 @@
+長安計畫 Project Chang'an — 授權總覽 / License overview
+
+本 repo 依內容分為三種授權：
+
+1. 程式碼 Code — MIT License（見 LICENSE-MIT）
+   scripts/ 及其他軟體原始碼。
+
+2. 譯文與專案文件 Translations & project documents — CC0 1.0 Universal（見 LICENSE-CC0）
+   units/（各層譯文、critic 報告、決策紀錄）、lexicon/、rules/、prompts/、benchmarks/、
+   spec.md、README.md 等本專案自行產生的內容，在法律允許的最大範圍內捐獻至公眾領域。
+
+3. 第三方底本 Third-party source texts — 依各自原授權（見 sources/README.md）
+   - sources/pli/：SuttaCentral bilara-data，CC0 1.0
+   - sources/lzh/：CBETA 文本，CC BY-NC-SA 3.0 TW。這些檔案不適用上述第 1、2 項。
