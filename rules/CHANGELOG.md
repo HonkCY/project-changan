@@ -2,6 +2,13 @@
 
 每一次規則或術語變更都要記錄：change / reason / affected passages / 是否需重跑（spec §11）。
 
+## rules v0.4 — 2026-11-28
+
+- **change**：新增 R7–R14（刪冗字不刪命題、承前省略、話題先行、節奏貼合功能、公式固定非公式求變、輕連接、指示詞與虛詞、不夾注）。
+- **reason**：Phase 0 羅什 style profile（docs/kumarajiva-style-profile.md），依據 corpus 計量與 319 條驗證過的同經異譯標註。
+- **affected passages**：SN 56.11 baseline——「我於『……』」格位語序（R9）、「此」「於」過多（R13）。
+- **rerun needed**：建議重潤 SN 56.11（待 Honk 同意）；Q1（重複壓縮）待決。
+
 ## lexicon v0.3 — 2026-11-28
 
 - **change**：依羅什 corpus 待審清單，Honk 審定：五取蘊（用蘊不用陰）、阿耨多羅三藐三菩提、八正道、
