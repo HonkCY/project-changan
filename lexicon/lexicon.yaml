@@ -2,7 +2,7 @@
 # status: provisional（暫定，試點後檢討）| adopted（coordinator 正式採用）| contested（待裁決）
 # worker 不得自行修改本檔；新術語請列入輸出的 new_terms。
 # v0.2 起選詞依 rules R5：在義理不變的前提下，以「羅什會怎麼譯」為準，美感優先於字面精確。
-version: "0.3"
+version: "0.4"
 spec_version: "0.2"
 updated: 2026-11-28
 
@@ -12,6 +12,7 @@ defaults:
     - {version: "0.1", date: 2026-11-28, by: coordinator, change: 初版建立}
     - {version: "0.2", date: 2026-11-28, by: coordinator, change: 依 R5 改採羅什式選詞，見 rules/CHANGELOG.md}
     - {version: "0.3", date: 2026-11-28, by: human, change: Honk 審定羅什 corpus 待審清單 L1–L8，見 docs/lexicon-review-queue.md}
+    - {version: "0.4", date: 2026-11-28, by: human, change: "vitakka／vicāra 定為「思／察」（初禪公式「有思有察」）"}
 
 terms:
 
@@ -569,3 +570,24 @@ terms:
     semantic_notes: 有感而發的話。Layer C 可不用名詞，直接以動詞處理（如「歎曰」）。
     examples: [sn56.11:14.1]
     status: provisional
+
+  # ── 禪定 ──────────────────────────────────────
+  - lemma: vitakka / vicāra
+    canonical: 思 / 察
+    variants: [尋思 / 伺察]
+    forbidden: [覺 / 觀, 尋 / 伺]
+    semantic_notes: >
+      經文定義：SN 41.6「先 vitakka、vicāra，然後開口說話，故為語行」；MN 117 以 vitakka 為 saṅkappa（正思惟）的同義詞。
+      即帶語言的「想」與在其上的「察看、琢磨」。初禪公式作「有思有察」，二禪作「思察止息……一心無思無察」。
+    historical_notes: >
+      羅什作「覺／觀」（例 T08n0223_p0243a12），玄奘以後作「尋／伺」。「覺」易讀成覺悟、「觀」易讀成觀想並與 vipassanā 撞名；
+      「尋／伺」對現代母語者幾近音譯。羅什選「覺觀」時兩字尚近日常字義，依其精神今日改用今日的日常字，不算格義。
+    reader_note: >
+      首次出現附譯注：本譯依經文定義（SN 41.6、MN 117）譯為「思、察」；《清淨道論》系統另解為「投注、維持注意力」，
+      舊譯作「覺觀」「尋伺」。
+    exceptions: "非禪定脈絡的 vitakka（如 kāmavitakka 欲念）依語境譯「念」「思」，另議。"
+    open_issue: "cetanā 傳統亦譯「思」，遇到時須另定譯法以免撞名。"
+    decision: "Honk 2026-11-28 同意：選邊依經文讀法，以譯注交代另一派解讀。"
+    examples: []
+    status: adopted
+

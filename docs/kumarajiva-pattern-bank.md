@@ -117,9 +117,9 @@
 
 ### P18　四禪
 - **巴利**：vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharati …
-- **長安寫法**：「離欲、離惡不善法，有覺有觀，離生喜樂，入初禪。滅諸覺觀，內清淨故，一心無覺無觀，定生喜樂，入第二禪……」
+- **長安寫法**：「離欲、離惡不善法，有思有察，離生喜樂，入初禪。思察止息，內心清淨，一心無思無察，定生喜樂，入第二禪……」（句式依羅什，譯名依 lexicon v0.4）
 - **證據**：T08n0223_p0243a12–13（大品），T25n1509_p0381b15（大智度論）。
-- **注意**：句式可直接用；「覺／觀」（vitakka／vicāra）是羅什譯名，現代較通行「尋／伺」，屬術語換字，**待 Honk 審定**（見文末）。
+- **注意**：羅什作「有覺有觀」。vitakka／vicāra 已由 Honk 審定為「思／察」（lexicon v0.4），首次出現附譯注說明經文定義與另一派解讀。
 
 ### P19　皈依
 - **巴利**：Esāhaṁ bhagavantaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca. Upāsakaṁ maṁ bhagavā dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gataṁ.
@@ -136,7 +136,7 @@
 | 項目 | 選項 | coordinator 建議 |
 |---|---|---|
 | P05 經末歡喜 | **已審定：B「聞佛所說，皆大歡喜」**（Honk：常用語強度已在文化上降級，閱讀較順） | — |
-| P18 vitakka／vicāra | 「覺／觀」（羅什）／「尋／伺」（玄奘以後、現代通行） | 「尋／伺」（現代讀者較易查到、較少歧義；「覺」易與覺悟混淆） |
+| P18 vitakka／vicāra | **已審定：「思／察」**（有思有察；依經文定義，譯注交代另一派讀法） | — |
 
 ## 尚無羅什證據的公式（之後補）
 
