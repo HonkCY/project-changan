@@ -282,6 +282,8 @@ def cmd_render(a):
     elif meta["role"] == "literary":
         for p in out["passages"]:
             print(p["text"].strip(), end="\n\n")
+        for n in out.get("notes") or []:
+            print(f"〔譯注 {', '.join(n.get('segments') or [])}〕{n.get('note')}")
     else:
         print(yaml.safe_dump(out, allow_unicode=True, sort_keys=False, width=1000))
     return 0

@@ -2,6 +2,21 @@
 
 每一次規則或術語變更都要記錄：change / reason / affected passages / 是否需重跑（spec §11）。
 
+## rules v0.2 · lexicon v0.2 — 2026-11-28
+
+- **change**：
+  - 新增 R5「美感優先於字面精確」：lexicon 與 Layer C 的選詞以「羅什會怎麼譯」為準；spec §1.1 命題忠實與 §1.2 義理底線不變。
+  - R1：Layer C 沿用 Layer B 的 peyyāla 展開與溯源，不必重記。
+  - Layer C 輸出新增 `notes`（譯注），譯注不再嵌入正文。
+  - lexicon 依 R5 修訂：正志→正思惟、與不愛者會合→怨憎會、與所愛者別離→愛別離、所求不得→求不得、
+    渴愛→愛、現證覺悟→覺、證知→通達、趣苦滅道→苦滅道、招致再有→能招後有、再有→後有、
+    無執著→無著、於先前未曾聽聞之法→於先未聞法、遠塵離垢的法眼→遠塵離垢法眼；
+    三個 contested 條目（正思惟、苦集、阿若憍陳如）改為 provisional。
+- **reason**：Honk 指示本專案以美感為主、精確為次，選詞應思考鳩摩羅什會怎麼做。
+  另外，Hydrogen vs Neon 基準測試中四份 critic 報告一致指出 Layer C 太貼近 Layer B、譯注夾在正文、peyyāla 溯源欄位缺漏。
+- **affected passages**：SN 56.11 全部 benchmark runs（皆為測試用，未進入 accepted）。
+- **rerun needed**：是。SN 56.11 以 rules v0.2 · lexicon v0.2 重跑 Layer B → Layer C → Critic。
+
 ## rules v0.1 · lexicon v0.1 — 2026-11-28
 
 - **change**：建立 operational rules R1–R4；建立 lexicon 初版（以 SN 56.11 所需術語為主）。

@@ -1,7 +1,8 @@
 # 長安 Central Lexicon（spec §5）
 # status: provisional（暫定，試點後檢討）| adopted（coordinator 正式採用）| contested（待裁決）
 # worker 不得自行修改本檔；新術語請列入輸出的 new_terms。
-version: "0.1"
+# v0.2 起選詞依 rules R5：在義理不變的前提下，以「羅什會怎麼譯」為準，美感優先於字面精確。
+version: "0.2"
 spec_version: "0.1"
 updated: 2026-11-28
 
@@ -9,6 +10,7 @@ defaults:
   source_language: pli
   history:
     - {version: "0.1", date: 2026-11-28, by: coordinator, change: 初版建立}
+    - {version: "0.2", date: 2026-11-28, by: coordinator, change: 依 R5 改採羅什式選詞，見 rules/CHANGELOG.md}
 
 terms:
 
@@ -67,9 +69,12 @@ terms:
     variants: []
     semantic_notes: >
       名號由「aññāsi（他已了知）」與 Koṇḍañña 合成，經文正是在解釋此名的由來（14.2→14.3）。
-      Layer C 須讓讀者看得出「了知」與名號的關聯，必要時以譯注說明。
+      正文照羅什的作法直書「阿若憍陳如」，不在正文夾注；「阿若」與「已知」的關聯放在 Layer C 的 notes（譯注）。
+      正文可用「已知」呼應名號，例如以「是故名為阿若憍陳如」收束。
     examples: [sn56.11:14.3]
-    status: contested
+    status: provisional
+    history:
+      - {version: "0.2", change: "contested → provisional；譯注移出正文（R5）"}
 
   - lemma: samaṇa
     canonical: 沙門
@@ -148,9 +153,9 @@ terms:
     status: provisional
 
   - lemma: abhisambuddha
-    canonical: 現證覺悟
-    variants: [證悟, 現正覺]
-    semantic_notes: 如來親自徹底覺知。
+    canonical: 覺
+    variants: [自覺, 證悟, 現正覺]
+    semantic_notes: 如來親自徹底覺知。可依句式作「如來所覺」「如來自覺」。v0.1 的「現證覺悟」過於冗重，已棄用（R5）。
     examples: [sn56.11:2.4]
     status: provisional
 
@@ -166,11 +171,12 @@ terms:
     status: provisional
 
   - lemma: abhiññā
-    canonical: 證知
-    variants: [勝智]
+    canonical: 通達
+    variants: [證知, 勝智]
     forbidden: [神通]
     semantic_notes: >
-      此處為「直接的、親證的了知」。在其他脈絡（六神通）才指超常能力，此處譯作「神通」屬誤譯。
+      此處為「直接的、親證的了知」。在其他脈絡（六神通）才指超常能力，此處譯作「神通」屬誤譯（義理底線，R5 不得放寬）。
+      「通達」為漢譯常見的「透徹了知」義，音節與「寂靜、正覺、涅槃」相諧。
     exceptions: 六神通脈絡另議。
     examples: [sn56.11:2.4]
     status: provisional
@@ -201,14 +207,16 @@ terms:
     status: provisional
 
   - lemma: sammāsaṅkappa
-    canonical: 正志
-    variants: [正思惟]
+    canonical: 正思惟
+    variants: [正志]
     semantic_notes: >
-      saṅkappa 為意向、意願（出離、無瞋、無害之志），不是一般的「思考」。
-      「正思惟」雖最通行，但現代讀者易誤為「正確地思考」；依 spec §1.3（source 先於傳統）暫採「正志」。
-    historical_notes: 中阿含多作「正志」，雜阿含多作「正思惟」。
+      saṅkappa 為意向、意願（出離、無瞋、無害之志），不只是「思考」。
+      依 R5 採羅什與雜阿含通行的「正思惟」；其意向義必要時在譯注說明。
+    historical_notes: 中阿含多作「正志」；雜阿含與羅什譯典作「正思惟」。
     examples: [sn56.11:3.3]
-    status: contested
+    status: provisional
+    history:
+      - {version: "0.2", change: "正志 → 正思惟（R5）"}
 
   - lemma: sammāvācā
     canonical: 正語
@@ -257,10 +265,12 @@ terms:
     canonical: 苦集
     variants: [苦之集起]
     semantic_notes: >
-      samudaya 為「生起、來源」。「集」是傳統譯名，但現代讀者不易理解；
-      Layer C 可在首次出現處以句法帶出「苦所由起」之意，術語本身仍用「苦集」。
+      samudaya 為「生起、來源」。依 R5 直用「苦集」，不在正文加解釋性的句子；
+      經文緊接著說明集即是愛，意義由上下文自明。必要時於譯注說明。
     examples: [sn56.11:4.3]
-    status: contested
+    status: provisional
+    history:
+      - {version: "0.2", change: "取消正文帶出「苦所由起」的指示（R5）"}
 
   - lemma: dukkhanirodha
     canonical: 苦滅
@@ -268,8 +278,8 @@ terms:
     status: provisional
 
   - lemma: dukkhanirodhagāminī paṭipadā
-    canonical: 趣苦滅道
-    variants: [導向苦滅之道, 苦滅道跡]
+    canonical: 苦滅道
+    variants: [趣苦滅道, 苦滅道跡]
     historical_notes: 雜阿含 379 作「苦滅道跡」。
     examples: [sn56.11:4.8]
     status: provisional
@@ -295,21 +305,25 @@ terms:
     status: provisional
 
   - lemma: appiyehi sampayoga
-    canonical: 與不愛者會合
-    variants: [怨憎會]
-    semantic_notes: 原文是「不喜愛的」，不是「怨恨、憎惡的」；傳統譯名「怨憎會」語氣加重。
+    canonical: 怨憎會
+    variants: [與不愛者會]
+    semantic_notes: >
+      原文是「不喜愛的」，「怨憎」語氣略重。依 R5 採傳統三字譯名，與「愛別離」「求不得」成組，
+      節奏與誦讀性遠勝直譯；此為已知且接受的措辭取捨，記錄於此。
     examples: [sn56.11:4.2]
     status: provisional
+    history:
+      - {version: "0.2", change: "與不愛者會合 → 怨憎會（R5）"}
 
   - lemma: piyehi vippayoga
-    canonical: 與所愛者別離
-    variants: [愛別離]
+    canonical: 愛別離
+    variants: [與所愛者別離]
     examples: [sn56.11:4.2]
     status: provisional
 
   - lemma: yampicchaṁ na labhati
-    canonical: 所求不得
-    variants: [求不得]
+    canonical: 求不得
+    variants: [所求不得]
     examples: [sn56.11:4.2]
     status: provisional
 
@@ -319,15 +333,17 @@ terms:
     status: provisional
 
   - lemma: taṇhā
-    canonical: 渴愛
-    variants: [愛]
-    semantic_notes: 單字「愛」在現代中文多指正面情感，易誤讀；採「渴愛」。
+    canonical: 愛
+    variants: [渴愛]
+    semantic_notes: >
+      依 R5 採漢譯通用的「愛」，與欲愛、有愛、無有愛一致。
+      單用且上下文不足以排除「愛情、慈愛」誤讀時，可用「渴愛」。
     examples: [sn56.11:4.4]
     status: provisional
 
   - lemma: ponobbhavika
-    canonical: 招致再有
-    variants: [導致後有]
+    canonical: 能招後有
+    variants: [招致再有]
     examples: [sn56.11:4.4]
     status: provisional
 
@@ -386,14 +402,14 @@ terms:
     status: provisional
 
   - lemma: anālaya
-    canonical: 無執著
-    variants: [無所依著]
+    canonical: 無著
+    variants: [無執著, 無所依著]
     examples: [sn56.11:4.7]
     status: provisional
 
   # ── 三轉十二行相 ──────────────────────────────
   - lemma: pubbe ananussutesu dhammesu
-    canonical: 於先前未曾聽聞之法
+    canonical: 於先未聞法
     examples: [sn56.11:5.1]
     status: provisional
 
@@ -452,22 +468,24 @@ terms:
     status: provisional
 
   - lemma: punabbhava
-    canonical: 再有
-    variants: [後有]
+    canonical: 後有
+    variants: [再有]
     examples: [sn56.11:10.3]
     status: provisional
 
   # ── 法眼與法輪 ────────────────────────────────
   - lemma: virajaṁ vītamalaṁ dhammacakkhu
-    canonical: 遠塵離垢的法眼
-    variants: [遠塵離垢法眼]
+    canonical: 遠塵離垢法眼
+    variants: []
     examples: [sn56.11:11.1]
     status: provisional
 
   - lemma: samudayadhamma / nirodhadhamma
     canonical: 集法 / 滅法
     variants: [有生起之性 / 有滅去之性]
-    semantic_notes: 「凡是會生起的，都會滅去」。Layer C 須讓此義一讀即明。
+    semantic_notes: >
+      「凡是會生起的，都會滅去」。canonical 與 variant 只能擇一，不得在正文並列（基準測試中造成疊床架屋）。
+      Layer C 可不拘術語字面，以簡潔句式直接寫出此義。
     examples: [sn56.11:11.2]
     status: provisional
 
@@ -531,6 +549,6 @@ terms:
   - lemma: udāna
     canonical: 感興語
     variants: [優陀那]
-    semantic_notes: 有感而發的話。
+    semantic_notes: 有感而發的話。Layer C 可不用名詞，直接以動詞處理（如「歎曰」）。
     examples: [sn56.11:14.1]
     status: provisional
