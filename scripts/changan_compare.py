@@ -10,6 +10,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from changan import reader_text  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -25,7 +28,8 @@ def blocks(a, b, order):
             else:
                 ib += 1; tb.append(b[ib]); eb = b[ib]["segments"][-1]
         s, e = ta[0]["segments"][0].split(":")[1], ea.split(":")[1]
-        out.append({"ref": s if s == e else f"{s}–{e}", "a": [x["text"] for x in ta], "b": [x["text"] for x in tb]})
+        out.append({"ref": s if s == e else f"{s}–{e}", "a": [reader_text(x["text"]) for x in ta],
+                    "b": [reader_text(x["text"]) for x in tb]})
         ia += 1; ib += 1
     return out
 
@@ -41,7 +45,7 @@ def main():
         Path(sys.argv[sys.argv.index("--json") + 1]).write_text(json.dumps(bl, ensure_ascii=False), encoding="utf-8")
     L = [f"# {unit}：{na} 與 {nb} 對照", "", f"- **{na}**：{A.get('label','')}（rules {A['versions']['rules']} · lexicon {A['versions']['lexicon']}）",
          f"- **{nb}**：{B.get('label','')}（rules {B['versions']['rules']} · lexicon {B['versions']['lexicon']}）",
-         "- 〔 〕為依 rules R1 展開的底本省略（…pe…）。", "", "## 一、逐段對照", "", f"| 段落 | {na} | {nb} |", "|---|---|---|"]
+         "- 讀者版本不顯示底本省略（…pe…）的展開標記；標記保留在 YAML。", "", "## 一、逐段對照", "", f"| 段落 | {na} | {nb} |", "|---|---|---|"]
     for x in bl:
         L.append(f"| {x['ref']} | {'<br><br>'.join(x['a'])} | {'<br><br>'.join(x['b'])} |")
     prof = B.get("lineage", {}).get("profile_pass")

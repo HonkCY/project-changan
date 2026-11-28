@@ -85,6 +85,25 @@ def git_state() -> dict:
 
 # ── 組 prompt ──────────────────────────────────────────────
 
+def reader_text(text: str) -> str:
+    """Reader-facing text: drop the 〔 〕 peyyāla markers (kept only in YAML, rules R1)."""
+    return re.sub(r"[〔〕]", "", text)
+
+
+def write_reader_md(unit: str, name: str) -> Path:
+    """Render units/<unit>/final/<name>.yaml as a clean reader Markdown file."""
+    d = load_yaml(unit_dir(unit) / "final" / f"{name}.yaml")
+    md = [f"# 轉法輪經（{unit.upper().replace('SN', 'SN ')}）— {d.get('label', name)}" if unit.startswith("sn56.11")
+          else f"# {unit} — {d.get('label', name)}", "",
+          f"> rules {d['versions']['rules']} · lexicon {d['versions']['lexicon']}。出處、展開標記與審查紀錄見 `{name}.yaml` 與 `decisions.yaml`。", ""]
+    md += [reader_text(p["text"]).strip() + "\n" for p in d["passages"]]
+    if d.get("notes"):
+        md += ["---", "", "## 譯注", ""] + [f"- （{', '.join(n['segments'])}）{n['note']}" for n in d["notes"]]
+    out = unit_dir(unit) / "final" / f"{name}.md"
+    out.write_text("\n".join(md) + "\n", encoding="utf-8")
+    return out
+
+
 def target_output(unit: str, target: str) -> str:
     """Output YAML of a run, or of an accepted text (target 'final' or 'final:<name>')."""
     if target == "final" or target.startswith("final:"):
@@ -328,7 +347,7 @@ def cmd_render(a):
             print(f"{s['id']}\t{s['text']}")
     elif meta["role"] in LITERARY_ROLES:
         for p in out["passages"]:
-            print(p["text"].strip(), end="\n\n")
+            print(reader_text(p["text"]).strip(), end="\n\n")
         for n in out.get("notes") or []:
             print(f"〔譯注 {', '.join(n.get('segments') or [])}〕{n.get('note')}")
     else:

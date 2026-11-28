@@ -1,6 +1,6 @@
 unit: sn56.11
 status: accepted
-label: post-profile（羅什 style profile 後）
+label: post-profile（羅什 style profile 後；Honk 盲測修訂）
 accepted: '2026-11-28'
 accepted_by: coordinator
 versions:
@@ -107,6 +107,62 @@ coordinator_edits:
   reason: 句首「是」易讀成判斷詞（critic post-final）；同「轉此無上法輪」
   evidence: null
   stage: after critic post-final
+- from: 苦滅聖諦者，即於彼愛，無餘離貪、滅、捨、捨離、解脫、無著。
+  to: 苦滅聖諦者，即彼愛離貪無餘而滅，捨之離之，解脫無著。
+  count: 1
+  segments:
+  - sn56.11:4.6
+  - sn56.11:4.7
+  reason: Honk：兩版都看不懂。六個抽象名詞改寫成有動詞的句子（virāga 離貪、nirodha 滅、cāga 捨、paṭinissagga 離、mutti 解脫、anālaya 無著，命題全在）
+  stage: after Honk blind review
+- from: 諸比丘！是四聖諦如是三轉十二行相，我之如實知見猶未極清淨時，
+  to: 諸比丘！我於此四聖諦，如是三轉十二行相如實知見，猶未極清淨時，
+  count: 1
+  segments:
+  - sn56.11:9.1
+  - sn56.11:9.1
+  reason: Honk：新版斷句不如舊版；改用舊版斷句（R9 話題先行在此不適用）
+  stage: after Honk blind review
+- from: 諸比丘！是四聖諦如是三轉十二行相，我之如實知見既已極清淨，
+  to: 諸比丘！我於此四聖諦，如是三轉十二行相如實知見，既已極清淨，
+  count: 1
+  segments:
+  - sn56.11:10.1
+  - sn56.11:10.1
+  reason: 同上，與 9.1 對稱
+  stage: after Honk blind review
+- from: 不應行是二邊
+  to: 不應行此二邊
+  count: 1
+  segments:
+  - sn56.11:2.1
+  - sn56.11:2.3
+  reason: Honk：除 4.3–4.5 外，指示詞用「此」較好
+  stage: after Honk blind review
+- from: 不近是二邊
+  to: 不近此二邊
+  count: 1
+  segments:
+  - sn56.11:2.4
+  - sn56.11:2.4
+  reason: 同上
+  stage: after Honk blind review
+- from: 是即如來所覺中道
+  to: 此即如來所覺中道
+  count: 1
+  segments:
+  - sn56.11:3.1
+  - sn56.11:3.4
+  reason: 同上
+  stage: after Honk blind review
+- from: 是為最後生
+  to: 此是最後生
+  count: 1
+  segments:
+  - sn56.11:10.2
+  - sn56.11:10.3
+  reason: 同上
+  stage: after Honk blind review
 passages:
 - segments:
   - sn56.11:0.1
@@ -125,16 +181,16 @@ passages:
   - sn56.11:2.1
   - sn56.11:2.2
   - sn56.11:2.3
-  text: 「諸比丘！出家者不應行是二邊。何等為二？一者，耽著欲樂，下劣、粗俗，凡夫所行，非聖、無益；二者，自苦之行，是苦、非聖、無益。
+  text: 「諸比丘！出家者不應行此二邊。何等為二？一者，耽著欲樂，下劣、粗俗，凡夫所行，非聖、無益；二者，自苦之行，是苦、非聖、無益。
 - segments:
   - sn56.11:2.4
-  text: 諸比丘！不近是二邊，有如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃。
+  text: 諸比丘！不近此二邊，有如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃。
 - segments:
   - sn56.11:3.1
   - sn56.11:3.2
   - sn56.11:3.3
   - sn56.11:3.4
-  text: 何等為如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃？即是八正道，謂正見、正思惟、正語、正業、正命、正精進、正念、正定。是即如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃。
+  text: 何等為如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃？即是八正道，謂正見、正思惟、正語、正業、正命、正精進、正念、正定。此即如來所覺中道，能生眼、生智，趣向寂靜、通達、正覺、涅槃。
 - segments:
   - sn56.11:4.1
   - sn56.11:4.2
@@ -147,7 +203,7 @@ passages:
 - segments:
   - sn56.11:4.6
   - sn56.11:4.7
-  text: 苦滅聖諦者，即於彼愛，無餘離貪、滅、捨、捨離、解脫、無著。
+  text: 苦滅聖諦者，即彼愛離貪無餘而滅，捨之離之，解脫無著。
 - segments:
   - sn56.11:4.8
   - sn56.11:4.9
@@ -175,14 +231,14 @@ passages:
   text: 是苦滅道聖諦，我於先未聞法中，生眼、生智、生慧、生明、生光。是苦滅道聖諦應修，我於先〔未聞法中，生眼、生智、生慧、生明、生光〕。是苦滅道聖諦已修，我於先未聞法中，生眼、生智、生慧、生明、生光。
 - segments:
   - sn56.11:9.1
-  text: 諸比丘！是四聖諦如是三轉十二行相，我之如實知見猶未極清淨時，未嘗於諸天、魔、梵世間，及沙門、婆羅門、天、人眾中，自稱『已覺阿耨多羅三藐三菩提』。
+  text: 諸比丘！我於此四聖諦，如是三轉十二行相如實知見，猶未極清淨時，未嘗於諸天、魔、梵世間，及沙門、婆羅門、天、人眾中，自稱『已覺阿耨多羅三藐三菩提』。
 - segments:
   - sn56.11:10.1
-  text: 諸比丘！是四聖諦如是三轉十二行相，我之如實知見既已極清淨，乃於諸天、魔、梵世間，及沙門、婆羅門、天、人眾中，自稱『已覺阿耨多羅三藐三菩提』。
+  text: 諸比丘！我於此四聖諦，如是三轉十二行相如實知見，既已極清淨，乃於諸天、魔、梵世間，及沙門、婆羅門、天、人眾中，自稱『已覺阿耨多羅三藐三菩提』。
 - segments:
   - sn56.11:10.2
   - sn56.11:10.3
-  text: 我復生知見：『我有不壞解脫，是為最後生，今無後有。』」
+  text: 我復生知見：『我有不壞解脫，此是最後生，今無後有。』」
 - segments:
   - sn56.11:10.4
   - sn56.11:10.5
@@ -282,3 +338,9 @@ review:
     - 5.1–8.3「是苦聖諦」判為 substantive：不採納。《十誦律》轉法輪經同句式（T23n1435_p0448b），古漢語「是」可表「這是」，判斷命題仍在；列為 Honk 盲測重點。
     - 9.1/10.1 改回「我於此四聖諦」：不採納，為 profile R9 要改掉的格位語序（critic 擺盪）。
     - 4.7「即於彼愛」：小幅 style，維持。
+  human_blind:
+    result:
+      post_better: 19
+      pre_better: 1
+      same: 3
+    ref: benchmarks/2026-11-28-blind-sn5611.md
