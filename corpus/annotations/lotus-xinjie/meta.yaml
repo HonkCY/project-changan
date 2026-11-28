@@ -1,0 +1,28 @@
+job: lotus-xinjie
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0262
+    chapter: 妙法蓮華經信解品第四
+    first_line: T09n0262_p0016b08
+    chars: 4058
+  竺法護:
+    work: T0263
+    chapter: 信樂品第四
+    first_line: T09n0263_p0080a08
+    chars: 4709
+timestamp: '2026-11-28T13:43:41.932467+00:00'
+duration_seconds: 89.680621847
+usage:
+  input_tokens: 19233
+  output_tokens: 22102
+  thinking_tokens: 18799
+  cache_read_tokens: 0
+  total_tokens: 41335
+status: SUCCESS
+verification:
+  verified: 15
+  unverified: 0

@@ -1,0 +1,28 @@
+job: lotus-huacheng
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0262
+    chapter: 妙法蓮華經化城喻品第七
+    first_line: T09n0262_p0022a19
+    chars: 7118
+  竺法護:
+    work: T0263
+    chapter: 往古品第七
+    first_line: T09n0263_p0088b23
+    chars: 8462
+timestamp: '2026-11-28T13:45:11.995598+00:00'
+duration_seconds: 100.511562342
+usage:
+  input_tokens: 25505
+  output_tokens: 21206
+  thinking_tokens: 17774
+  cache_read_tokens: 0
+  total_tokens: 46711
+status: SUCCESS
+verification:
+  verified: 18
+  unverified: 0

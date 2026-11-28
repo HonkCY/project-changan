@@ -1,0 +1,28 @@
+job: lotus-fangbian
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0262
+    chapter: 妙法蓮華經方便品第二
+    first_line: T09n0262_p0005b25
+    chars: 5920
+  竺法護:
+    work: T0263
+    chapter: 正法華經善權品第二
+    first_line: T09n0263_p0068a01
+    chars: 7045
+timestamp: '2026-11-28T13:43:20.313335+00:00'
+duration_seconds: 90.984059405
+usage:
+  input_tokens: 23138
+  output_tokens: 21362
+  thinking_tokens: 16930
+  cache_read_tokens: 0
+  total_tokens: 44500
+status: SUCCESS
+verification:
+  verified: 18
+  unverified: 0

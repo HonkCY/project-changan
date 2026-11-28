@@ -1,0 +1,33 @@
+job: vima-05
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 文殊師利問疾品第五
+    first_line: T14n0475_p0544a26
+    chars: 2944
+  支謙:
+    work: T0474
+    chapter: 維摩詰所說經諸法言品第五
+    first_line: T14n0474_p0525b18
+    chars: 2979
+  玄奘:
+    work: T0476
+    chapter: 問疾品第五
+    first_line: T14n0476_p0567b25
+    chars: 4329
+timestamp: '2026-11-28T13:37:09.971462+00:00'
+duration_seconds: 93.240720669
+usage:
+  input_tokens: 20171
+  output_tokens: 21910
+  thinking_tokens: 18463
+  cache_read_tokens: 0
+  total_tokens: 42081
+status: SUCCESS
+verification:
+  verified: 14
+  unverified: 1

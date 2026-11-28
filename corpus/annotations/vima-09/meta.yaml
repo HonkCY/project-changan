@@ -1,0 +1,33 @@
+job: vima-09
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經入不二法門品第九
+    first_line: T14n0475_p0550b29
+    chars: 1961
+  支謙:
+    work: T0474
+    chapter: 維摩詰經不二入品第九
+    first_line: T14n0474_p0530c24
+    chars: 1770
+  玄奘:
+    work: T0476
+    chapter: 說無垢稱經不二法門品第九
+    first_line: T14n0476_p0577a12
+    chars: 2774
+timestamp: '2026-11-28T13:39:23.976014+00:00'
+duration_seconds: 85.462816955
+usage:
+  input_tokens: 16688
+  output_tokens: 19076
+  thinking_tokens: 15788
+  cache_read_tokens: 0
+  total_tokens: 35764
+status: SUCCESS
+verification:
+  verified: 16
+  unverified: 0

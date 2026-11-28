@@ -1,0 +1,33 @@
+job: vima-12
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經見阿閦佛品第十二
+    first_line: T14n0475_p0554c28
+    chars: 1729
+  支謙:
+    work: T0474
+    chapter: 維摩詰經見阿閦佛品第十二
+    first_line: T14n0474_p0534b18
+    chars: 1653
+  玄奘:
+    work: T0476
+    chapter: 觀如來品第十二
+    first_line: T14n0476_p0584a18
+    chars: 2679
+timestamp: '2026-11-28T13:41:12.260941+00:00'
+duration_seconds: 94.075158205
+usage:
+  input_tokens: 16463
+  output_tokens: 20360
+  thinking_tokens: 17051
+  cache_read_tokens: 0
+  total_tokens: 36823
+status: SUCCESS
+verification:
+  verified: 13
+  unverified: 0

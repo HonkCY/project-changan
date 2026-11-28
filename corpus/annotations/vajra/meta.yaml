@@ -1,0 +1,38 @@
+job: vajra
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0235
+    chapter: 全經
+    first_line: T08n0235_p0748c20
+    chars: 6484
+  菩提流支:
+    work: T0236a
+    chapter: 全經
+    first_line: T08n0236a_p0752c13
+    chars: 7770
+  真諦:
+    work: T0237
+    chapter: 全經
+    first_line: T08n0237_p0762a07
+    chars: 8237
+  義淨:
+    work: T0239
+    chapter: 全經
+    first_line: T08n0239_p0771c24
+    chars: 6492
+timestamp: '2026-11-28T13:45:52.575190+00:00'
+duration_seconds: 116.917450446
+usage:
+  input_tokens: 37495
+  output_tokens: 26573
+  thinking_tokens: 22175
+  cache_read_tokens: 0
+  total_tokens: 64068
+status: SUCCESS
+verification:
+  verified: 22
+  unverified: 0

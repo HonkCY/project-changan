@@ -1,0 +1,33 @@
+job: vima-14
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經囑累品第十四
+    first_line: T14n0475_p0557a07
+    chars: 913
+  支謙:
+    work: T0474
+    chapter: 維摩詰經囑累彌勒品第十四
+    first_line: T14n0474_p0536b11
+    chars: 847
+  玄奘:
+    work: T0476
+    chapter: 說無垢稱經囑累品第十四
+    first_line: T14n0476_p0587b08
+    chars: 1363
+timestamp: '2026-11-28T13:41:57.466031+00:00'
+duration_seconds: 71.069999761
+usage:
+  input_tokens: 13730
+  output_tokens: 14356
+  thinking_tokens: 11340
+  cache_read_tokens: 0
+  total_tokens: 28086
+status: SUCCESS
+verification:
+  verified: 15
+  unverified: 0

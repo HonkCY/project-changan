@@ -1,0 +1,28 @@
+job: xiaopin-01
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0227
+    chapter: 初品第一
+    first_line: T08n0227_p0537a25
+    chars: 5075
+  支婁迦讖:
+    work: T0224
+    chapter: 摩訶般若波羅蜜道行品第一
+    first_line: T08n0224_p0425c06
+    chars: 5924
+timestamp: '2026-11-28T13:45:08.384074+00:00'
+duration_seconds: 93.754882869
+usage:
+  input_tokens: 20769
+  output_tokens: 22366
+  thinking_tokens: 18332
+  cache_read_tokens: 0
+  total_tokens: 43135
+status: SUCCESS
+verification:
+  verified: 16
+  unverified: 0

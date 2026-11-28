@@ -1,0 +1,28 @@
+job: lotus-xu
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0262
+    chapter: 序品第一
+    first_line: T09n0262_p0001c19
+    chars: 5073
+  竺法護:
+    work: T0263
+    chapter: 光瑞品第一
+    first_line: T09n0263_p0063a07
+    chars: 7008
+timestamp: '2026-11-28T13:43:17.372003+00:00'
+duration_seconds: 111.147151992
+usage:
+  input_tokens: 22315
+  output_tokens: 25982
+  thinking_tokens: 21505
+  cache_read_tokens: 0
+  total_tokens: 48297
+status: SUCCESS
+verification:
+  verified: 18
+  unverified: 0

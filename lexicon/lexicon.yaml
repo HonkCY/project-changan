@@ -2,8 +2,8 @@
 # status: provisional（暫定，試點後檢討）| adopted（coordinator 正式採用）| contested（待裁決）
 # worker 不得自行修改本檔；新術語請列入輸出的 new_terms。
 # v0.2 起選詞依 rules R5：在義理不變的前提下，以「羅什會怎麼譯」為準，美感優先於字面精確。
-version: "0.2"
-spec_version: "0.1"
+version: "0.3"
+spec_version: "0.2"
 updated: 2026-11-28
 
 defaults:
@@ -11,6 +11,7 @@ defaults:
   history:
     - {version: "0.1", date: 2026-11-28, by: coordinator, change: 初版建立}
     - {version: "0.2", date: 2026-11-28, by: coordinator, change: 依 R5 改採羅什式選詞，見 rules/CHANGELOG.md}
+    - {version: "0.3", date: 2026-11-28, by: human, change: Honk 審定羅什 corpus 待審清單 L1–L8，見 docs/lexicon-review-queue.md}
 
 terms:
 
@@ -112,6 +113,8 @@ terms:
 
   - lemma: migadāya
     canonical: 鹿野苑
+    variants: [鹿林]
+    decision: "L8（Honk 2026-11-28）：維持鹿野苑，地名以讀者熟悉為重（羅什作「鹿林」）。"
     examples: [sn56.11:1.1]
     status: provisional
 
@@ -195,8 +198,10 @@ terms:
 
   # ── 八支聖道 ──────────────────────────────────
   - lemma: ariya aṭṭhaṅgika magga
-    canonical: 八支聖道
-    variants: [八聖道, 八正道]
+    canonical: 八正道
+    variants: [八聖道]
+    forbidden: [八支聖道]
+    decision: "L3（Honk 2026-11-28）：八正道。「八支聖道」只見於中阿含，羅什作「八聖道」，現代最通行為「八正道」。"
     semantic_notes: 字面為「具八支的聖道」。
     examples: [sn56.11:3.2]
     status: provisional
@@ -329,6 +334,9 @@ terms:
 
   - lemma: pañcupādānakkhandha
     canonical: 五取蘊
+    variants: []
+    forbidden: [五受陰, 五陰, 五盛陰]
+    decision: "L1（Honk 2026-11-28）：用「蘊」不用「陰」——現代一般佛教徒看不懂「五陰」。原文有 upādāna 時保留「取」；泛稱 khandha 時作「五蘊」。"
     examples: [sn56.11:4.2]
     status: provisional
 
@@ -450,15 +458,18 @@ terms:
     status: provisional
 
   - lemma: anuttara sammāsambodhi
-    canonical: 無上正等覺
-    forbidden: [阿耨多羅三藐三菩提]
-    semantic_notes: 不得帶入菩薩道、一佛乘語境（spec §1.2）。避免音譯以維持可讀性（spec §3.3）。
+    canonical: 阿耨多羅三藐三菩提
+    variants: [無上正等覺]
+    semantic_notes: 不得帶入菩薩道、一佛乘語境（spec §1.2）。
+    decision: "L2（Honk 2026-11-28）：採羅什音譯。這是羅什譯典中有記憶點的譯名，現代讀者也熟悉。羅什語料 3,428 次（例 T09n0262_p0002a02）。"
     examples: [sn56.11:9.1]
     status: provisional
 
   - lemma: akuppā vimutti
-    canonical: 不動解脫
+    canonical: 不壞解脫
+    variants: [不動解脫]
     semantic_notes: akuppa 為「不可動搖、不會退失」。
+    decision: "L7（Honk 2026-11-28）：不壞解脫（成實論 T32n1646_p0258a14、大智度論 T25n1509_p0233b10）。"
     examples: [sn56.11:10.3]
     status: provisional
 
@@ -475,8 +486,9 @@ terms:
 
   # ── 法眼與法輪 ────────────────────────────────
   - lemma: virajaṁ vītamalaṁ dhammacakkhu
-    canonical: 遠塵離垢法眼
+    canonical: 遠塵離垢，得法眼淨
     variants: []
+    decision: "L4（Honk 2026-11-28）：採羅什句式，兩個四字句（例 T09n0262_p0061a03、T14n0475_p0539a05）。"
     examples: [sn56.11:11.1]
     status: provisional
 
@@ -502,12 +514,16 @@ terms:
 
   # ── 諸天與世界 ────────────────────────────────
   - lemma: bhummā devā
-    canonical: 地居天
+    canonical: 地神
+    forbidden: [地居天]
+    decision: "L5（Honk 2026-11-28）：地神。《十誦律》轉法輪經作「地神」（T23n1435_p0448c19）；「地居天」不見於任何語料。"
     examples: [sn56.11:12.1]
     status: provisional
 
   - lemma: cātumahārājikā devā
-    canonical: 四大王天
+    canonical: 四天王
+    variants: [四大天王]
+    decision: "L6（Honk 2026-11-28）：四天王（羅什 248 次，例 T09n0262_p0009c10）。"
     examples: [sn56.11:12.3]
     status: provisional
 

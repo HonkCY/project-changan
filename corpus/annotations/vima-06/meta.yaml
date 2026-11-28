@@ -1,0 +1,33 @@
+job: vima-06
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經不思議品第六
+    first_line: T14n0475_p0546a04
+    chars: 2092
+  支謙:
+    work: T0474
+    chapter: 維摩詰所說經不思議品第六
+    first_line: T14n0474_p0527a16
+    chars: 1498
+  玄奘:
+    work: T0476
+    chapter: 說無垢稱經不思議品第六
+    first_line: T14n0476_p0570a29
+    chars: 3742
+timestamp: '2026-11-28T13:37:44.406096+00:00'
+duration_seconds: 122.702478443
+usage:
+  input_tokens: 17494
+  output_tokens: 29552
+  thinking_tokens: 24980
+  cache_read_tokens: 0
+  total_tokens: 47046
+status: SUCCESS
+verification:
+  verified: 15
+  unverified: 2

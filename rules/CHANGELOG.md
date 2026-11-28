@@ -2,6 +2,14 @@
 
 每一次規則或術語變更都要記錄：change / reason / affected passages / 是否需重跑（spec §11）。
 
+## lexicon v0.3 — 2026-11-28
+
+- **change**：依羅什 corpus 待審清單，Honk 審定：五取蘊（用蘊不用陰）、阿耨多羅三藐三菩提、八正道、
+  遠塵離垢，得法眼淨、地神、四天王、不壞解脫、鹿野苑（維持）。
+- **reason**：Phase 0 corpus 比對（docs/lexicon-review-queue.md）。
+- **affected passages**：SN 56.11 baseline（未更動，保留為語料研究前版本）。
+- **rerun needed**：待 style profile 與 rules v0.4 完成後一併評估 SN 56.11 是否重潤。
+
 ## spec v0.2 — 2026-11-28
 
 - **change**：新增 §0.1 Objective（忠實、義理、術語為底線；在底線內最大化漢文的美、節奏、自然、可誦；避免收斂成「更精緻的現代南傳直譯」），

@@ -1,0 +1,33 @@
+job: vima-07
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經觀眾生品第七
+    first_line: T14n0475_p0547a29
+    chars: 2864
+  支謙:
+    work: T0474
+    chapter: 觀人物品第七
+    first_line: T14n0474_p0528a11
+    chars: 2561
+  玄奘:
+    work: T0476
+    chapter: 觀有情品第七
+    first_line: T14n0476_p0572c06
+    chars: 3970
+timestamp: '2026-11-28T13:38:46.777062+00:00'
+duration_seconds: 99.847910845
+usage:
+  input_tokens: 19337
+  output_tokens: 22304
+  thinking_tokens: 18873
+  cache_read_tokens: 0
+  total_tokens: 41641
+status: SUCCESS
+verification:
+  verified: 15
+  unverified: 0

@@ -1,0 +1,33 @@
+job: vima-13
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+sources:
+  羅什:
+    work: T0475
+    chapter: 維摩詰所說經法供養品第十三
+    first_line: T14n0475_p0556a02
+    chars: 1779
+  支謙:
+    work: T0474
+    chapter: 維摩詰經法供養品第十三
+    first_line: T14n0474_p0535b12
+    chars: 1736
+  玄奘:
+    work: T0476
+    chapter: 說無垢稱經法供養品第十三
+    first_line: T14n0476_p0585c13
+    chars: 2639
+timestamp: '2026-11-28T13:41:35.128103+00:00'
+duration_seconds: 74.201939763
+usage:
+  input_tokens: 16638
+  output_tokens: 16123
+  thinking_tokens: 12828
+  cache_read_tokens: 0
+  total_tokens: 32761
+status: SUCCESS
+verification:
+  verified: 15
+  unverified: 0
