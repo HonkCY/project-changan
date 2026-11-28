@@ -1,0 +1,18 @@
+unit: sn22.59
+title_pli: Anattalakkhaṇasutta
+title_zh_provisional: 無我相經
+test_type: 問答型  # Phase 0 擴展試跑
+status: in_progress
+source:
+  text: sn22.59
+  manifest: sources/manifest.yaml
+parallels:
+  - id: sa34
+    title: 雜阿含 34《五比丘》
+    available: true
+  - id: sa33
+    title: 雜阿含 33《非我》
+    available: false
+  - id: t102
+    title: 佛說五蘊皆空經
+    available: false

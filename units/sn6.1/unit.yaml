@@ -1,0 +1,18 @@
+unit: sn6.1
+title_pli: Brahmāyācanasutta
+title_zh_provisional: 梵天勸請經
+test_type: 敘事型  # Phase 0 擴展試跑
+status: in_progress
+source:
+  text: sn6.1
+  manifest: sources/manifest.yaml
+parallels:
+  - id: ea19.1
+    title: 增壹阿含 19.1
+    available: true
+  - id: mn26
+    title: MN 26 聖求經（相應段）
+    available: false
+  - id: ma204
+    title: 中阿含 204《羅摩經》（部分）
+    available: false

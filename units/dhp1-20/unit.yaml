@@ -1,0 +1,15 @@
+unit: dhp1-20
+title_pli: Yamakavagga
+title_zh_provisional: 法句經·雙品
+test_type: 偈頌型  # Phase 0 擴展試跑
+status: in_progress
+source:
+  text: dhp1-20
+  manifest: sources/manifest.yaml
+parallels:
+  - id: t210.9
+    title: 法句經·雙要品（支謙等譯，T0210）
+    available: true
+  - id: uv31
+    title: Udānavarga（梵本）
+    available: false

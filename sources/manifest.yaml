@@ -3,9 +3,8 @@ upstream:
   sc-data:
     repo: https://github.com/suttacentral/sc-data
     commit: 04ac36fffb0987f1601e7f839f4f61661e3dd50a
-    commit_date: 2026-11-26T14:30:01Z
+    commit_date: 2026-11-26 14:30:01+00:00
     retrieved: 2026-11-28
-
 texts:
   sn56.11:
     language: pli
@@ -15,7 +14,6 @@ texts:
     upstream_path: sc_bilara_data/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json
     segments: 60
     notes: 底本含 "…pe…" 省略號（peyyāla），處理方式見 rules/operational-rules.md R1。
-
   sa379:
     language: lzh
     edition: 《雜阿含經》卷15 第379經（T02 n0099），CBETA 文本，SuttaCentral 分段（sct）
@@ -23,3 +21,42 @@ texts:
     upstream_path: sc_bilara_data/root/lzh/sct/sutta/sa/sa301-400/sa379_root-lzh-sct.json
     segments: 65
     role: parallel of sn56.11
+  sn22.59:
+    language: pli
+    root: pli/sn22.59_root-pli-ms.json
+    upstream_path: sc_bilara_data/root/pli/ms/sutta/sn/sn22/sn22.59_root-pli-ms.json
+    segments: 59
+    edition: Mahāsaṅgīti Tipiṭaka (ms), via SuttaCentral bilara-data
+    variant: pli/sn22.59_variant-pli-ms.json
+  sn6.1:
+    language: pli
+    root: pli/sn6.1_root-pli-ms.json
+    upstream_path: sc_bilara_data/root/pli/ms/sutta/sn/sn6/sn6.1_root-pli-ms.json
+    segments: 53
+    edition: Mahāsaṅgīti Tipiṭaka (ms), via SuttaCentral bilara-data
+    variant: pli/sn6.1_variant-pli-ms.json
+  dhp1-20:
+    language: pli
+    root: pli/dhp1-20_root-pli-ms.json
+    upstream_path: sc_bilara_data/root/pli/ms/sutta/kn/dhp/dhp1-20_root-pli-ms.json
+    segments: 108
+    edition: Mahāsaṅgīti Tipiṭaka (ms), via SuttaCentral bilara-data
+    variant: pli/dhp1-20_variant-pli-ms.json
+  sa34:
+    language: lzh
+    root: lzh/sa34_root-lzh-sct.json
+    upstream_path: sc_bilara_data/root/lzh/sct/sutta/sa/sa1-100/sa34_root-lzh-sct.json
+    segments: 33
+    edition: CBETA 文本，SuttaCentral 分段（sct）
+  ea19.1:
+    language: lzh
+    root: lzh/ea19.1_root-lzh-sct.json
+    upstream_path: sc_bilara_data/root/lzh/sct/sutta/ea/ea19/ea19.1_root-lzh-sct.json
+    segments: 46
+    edition: CBETA 文本，SuttaCentral 分段（sct）
+  t210.9:
+    language: lzh
+    root: lzh/t210.9_root-lzh-cbeta.json
+    edition: CBETA T0210〈雙要品〉（corpus/raw，CBETA API）
+    segments: 37
+    note: 以 CBETA 行號分段
