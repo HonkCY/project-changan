@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+# agy / 本機設定
+.gemini/
+.claude/settings.local.json

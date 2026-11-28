@@ -1,0 +1,32 @@
+unit: sn56.11
+title_pli: Dhammacakkappavattanasutta
+title_zh_provisional: 轉法輪經
+status: in_progress   # in_progress | under_review | accepted
+source:
+  text: sn56.11
+  manifest: sources/manifest.yaml
+parallels:
+  # 依 SuttaCentral parallels（/api/parallels/sn56.11）。目前已取得底本的標為 available。
+  - id: sa379
+    title: 雜阿含 379《轉法輪》
+    available: true
+  - id: t109
+    title: 佛說轉法輪經
+    available: false
+  - id: t110
+    title: 佛說三轉法輪經
+    available: false
+  - id: ma204
+    title: 中阿含 204《羅摩經》（部分平行）
+    available: false
+  - id: ea19.2
+    title: 增壹阿含 19.2
+    available: false
+pipeline:
+  # spec §7 的各階段；值為 runs/ 底下的 run id，或 decisions.yaml 的條目
+  semantic_translation: null
+  literary_translations: []
+  critic_reports: []
+  fidelity_check: null
+  parallel_comparison: null
+  coordinator_decision: null

@@ -1,0 +1,25 @@
+# 底本清單。每筆都固定到上游 commit，供 provenance 追溯。
+upstream:
+  sc-data:
+    repo: https://github.com/suttacentral/sc-data
+    commit: 04ac36fffb0987f1601e7f839f4f61661e3dd50a
+    commit_date: 2026-11-26T14:30:01Z
+    retrieved: 2026-11-28
+
+texts:
+  sn56.11:
+    language: pli
+    edition: Mahāsaṅgīti Tipiṭaka (ms), via SuttaCentral bilara-data
+    root: pli/sn56.11_root-pli-ms.json
+    variant: pli/sn56.11_variant-pli-ms.json
+    upstream_path: sc_bilara_data/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json
+    segments: 60
+    notes: 底本含 "…pe…" 省略號（peyyāla），處理方式見 rules/operational-rules.md R1。
+
+  sa379:
+    language: lzh
+    edition: 《雜阿含經》卷15 第379經（T02 n0099），CBETA 文本，SuttaCentral 分段（sct）
+    root: lzh/sa379_root-lzh-sct.json
+    upstream_path: sc_bilara_data/root/lzh/sct/sutta/sa/sa301-400/sa379_root-lzh-sct.json
+    segments: 65
+    role: parallel of sn56.11

@@ -1,0 +1,31 @@
+run_id: 20261128T121640Z_literal_gemini-4-neon-high_bench
+unit: sn56.11
+role: literal
+model: gemini-4-neon-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+versions:
+  spec: '0.1'
+  rules: '0.1'
+  lexicon: '0.1'
+inputs:
+  source: sn56.11
+  parallels:
+  - sa379
+prompt_sha256: 05130fea7480800526e1dd4f6d376a7a08a1fa7fa910d24a573f359d023e64b8
+repo:
+  commit: null
+  dirty: true
+timestamp: '2026-11-28T12:16:40.904141+00:00'
+duration_seconds: 258.906655288
+usage:
+  input_tokens: 23044
+  output_tokens: 34731
+  thinking_tokens: 26940
+  cache_read_tokens: 0
+  total_tokens: 57775
+agy_conversation_id: 3166de1f-a4ee-4930-b41c-2526a5f2c7ad
+valid: true
+validation_errors: []
+notes: null

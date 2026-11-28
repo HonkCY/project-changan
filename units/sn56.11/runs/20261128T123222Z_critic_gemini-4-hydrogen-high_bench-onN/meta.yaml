@@ -1,0 +1,34 @@
+run_id: 20261128T123222Z_critic_gemini-4-hydrogen-high_bench-onN
+unit: sn56.11
+role: critic
+model: gemini-4-hydrogen-high
+worker_runtime:
+  tool: agy
+  version: 1.5.17
+versions:
+  spec: '0.1'
+  rules: '0.1'
+  lexicon: '0.1'
+inputs:
+  source: sn56.11
+  parallels:
+  - sa379
+  layer_b: 20261128T121640Z_literal_gemini-4-neon-high_bench
+  target: 20261128T122136Z_literary_gemini-4-neon-high_bench
+  target_role: literary
+prompt_sha256: bcca011dd161cc8dbd838f4cd7252053b171984ca172381ea4f54d2e7c968e72
+repo:
+  commit: null
+  dirty: true
+timestamp: '2026-11-28T12:32:22.713944+00:00'
+duration_seconds: 116.444970437
+usage:
+  input_tokens: 35207
+  output_tokens: 26007
+  thinking_tokens: 23039
+  cache_read_tokens: 0
+  total_tokens: 61214
+agy_conversation_id: 36a90206-34e6-4436-b73b-5655d741533e
+valid: true
+validation_errors: []
+notes: null
