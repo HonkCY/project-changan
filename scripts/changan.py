@@ -114,6 +114,22 @@ def target_output(unit: str, target: str) -> str:
     return (run_dir(unit, target) / "output.yaml").read_text(encoding="utf-8")
 
 
+Q1_CRITIC_BRIEF = """這份譯文刻意合併了口傳公式性的重複（docs/phase0-kumarajiva-corpus.md Q1），下方列出每一處合併。
+spec §4「保留所有重複」在這裡**暫停適用**，不要因為重複被合併就判為 omission 或 peyyala 問題。
+請改為逐處檢查：
+1. 語義壓縮（不允許）：合併後，底本的每一個命題是否仍在譯文中可辨認？是否有某一項的謂語、否定、條件、主體因合併而消失或混淆？
+2. 合併後讀者能否無歧義地還原每一項（例如「亦如是」所承接的範圍是否清楚）？
+3. 被合併的重複是否其實帶有論證、修辭或教學功能（對比、遞進、問答推進），而不只是口傳記憶用？
+每處合併都要在 issues 裡給出結論（沒有問題也寫一條 severity: minor、category: coverage 的確認），並在 suggestion 說明是否建議保留完整版。"""
+
+
+def target_compressions(unit: str, target: str) -> list:
+    if target == "final" or target.startswith("final:"):
+        name = target.split(":", 1)[1] if ":" in target else "final"
+        return load_yaml(unit_dir(unit) / "final" / f"{name}.yaml").get("compressions") or []
+    return []
+
+
 def target_role(unit: str, target: str) -> str:
     if target == "final" or target.startswith("final:"):
         return "literary"
@@ -202,6 +218,11 @@ def build_prompt(role: str, unit: str, layer_b: str | None, target: str | None,
                                  (run_dir(unit, layer_b) / "output.yaml").read_text(encoding="utf-8")))
             inputs["layer_b"] = layer_b
         parts.append(section(f"待審譯文：{kind}（{target}）", target_output(unit, target)))
+        comps = target_compressions(unit, target)
+        if comps:
+            parts.append(section("Q1 研究：本譯文是公式壓縮候選（審查方式改變）", Q1_CRITIC_BRIEF + "\n\n"
+                                 + yaml.safe_dump(comps, allow_unicode=True, sort_keys=False, width=1000)))
+            inputs["q1_compressions"] = [c["id"] for c in comps]
         inputs["target"] = target
         inputs["target_role"] = trole
 
